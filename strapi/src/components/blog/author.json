@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_blog_authors",
+  "info": {
+    "displayName": "Author",
+    "icon": "user",
+    "description": "The writer shown in the blog post header."
+  },
+  "options": {},
+  "attributes": {
+    "name": { "type": "string" },
+    "designation": { "type": "string" },
+    "avatar": { "type": "media", "multiple": false, "allowedTypes": ["images"] }
+  }
+}

@@ -1,0 +1,35 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import HeroV2StickyBlock from '@/components/sections/home-v2/HeroV2StickyBlock.astro';
+import HomeV2AboutSection from '@/components/sections/home-v2/HomeV2AboutSection.astro';
+import HomeV2WorkSection from '@/components/sections/home-v2/HomeV2WorkSection.astro';
+import HomeV2PropertySection from '@/components/sections/home-v2/HomeV2PropertySection.astro';
+import TestimonialV2Section from '@/components/sections/home-v2/TestimonialV2Section.astro';
+import TeamSection from '@/components/sections/home-v2/TeamSection.astro';
+import OurBlogSection from '@/components/sections/home-v2/OurBlogSection.astro';
+import Cta from '@/components/global/Cta.astro';
+import Footer from '@/components/global/Footer.astro';
+
+// Initial states for breakpoint-specific interactions, from the original export.
+const interactionStyles = "@media (min-width:992px) {html.w-mod-js:not(.w-mod-ix) [data-w-id=\"b1614e61-fd9f-4aad-33cb-564a96384ce7\"] {-webkit-transform:translate3d(0, 150%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 150%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 150%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 150%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);}}";
+---
+
+<BaseLayout pageId="67d64f05c13128f252cb2ca2" interactionStyles={interactionStyles}>
+  <div class="page-wrapper">
+    <div class="main-wrapper">
+      <HeroV2StickyBlock />
+      <div class="non-sticky">
+        <HomeV2AboutSection />
+        <HomeV2WorkSection />
+        <HomeV2PropertySection />
+        <TestimonialV2Section />
+        <TeamSection />
+        <OurBlogSection />
+      </div>
+      <Cta />
+    </div>
+    <div class="home-v2-footer">
+      <Footer />
+    </div>
+  </div>
+</BaseLayout>

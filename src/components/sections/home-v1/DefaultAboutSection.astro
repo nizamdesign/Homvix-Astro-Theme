@@ -1,0 +1,35 @@
+---
+import { isCurrentPath } from '@/lib/utils';
+
+const isCurrent = (href: string) => isCurrentPath(Astro.url.pathname, href);
+---
+
+<section class="default-about-section">
+  <div class="default-about-gap">
+    <div class="w-layout-blockcontainer main-container w-container">
+      <div class="default-about-content-wrap">
+        <div data-w-id="696d3fdb-f451-68d9-c03c-e6b7df8c2fc9" style="-webkit-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="default-about-content-block">
+          <div class="section-tag-block">
+            <div class="section-tag">
+              <div class="section-tag-text">who we are</div>
+            </div>
+          </div>
+          <div class="default-about-content">
+            <div data-w-id="696d3fdb-f451-68d9-c03c-e6b7df8c2fce" class="default-about-details">
+              <div data-w-id="696d3fdb-f451-68d9-c03c-e6b7df8c2fcf" class="about-image-block"><img src="/images/About-Image.webp" loading="lazy" alt="About Image" class="about-image"></div>
+              <div class="summery-block">
+                <h2 class="header-large">At Homvix, we simplify real estate by connecting buyers, sellers, and professionals for seamless transactions. Find your ideal home or investment with ease.</h2>
+              </div>
+            </div>
+            <div class="about-us-button-block">
+              <a href="/about" class:list={["primary-button black w-inline-block", { "w--current": isCurrent("/about") }]} aria-current={isCurrent("/about") ? "page" : undefined}>
+                <div class="button-text">More about  us</div>
+                <div class="button-arrow-block"><img src="/images/Light-Arrow.svg" loading="lazy" alt="Light Arrow Image" class="button-arrow"><img src="/images/Light-Arrow.svg" loading="lazy" alt="Light Arrow Image" class="button-arrow-ab"></div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

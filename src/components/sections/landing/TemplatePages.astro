@@ -1,0 +1,117 @@
+---
+import { isCurrentPath } from '@/lib/utils';
+
+const isCurrent = (href: string) => isCurrentPath(Astro.url.pathname, href);
+---
+
+<section id="Template-Page" class="template-pages">
+  <div class="w-layout-blockcontainer template-page-container w-container">
+    <div class="pages-content-wrap">
+      <div class="pages-content-block">
+        <div data-w-id="87a4865f-c78f-5408-fff6-bbbe5c962d52" style="-webkit-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="template-page-tag-block">
+          <div class="template-tag">
+            <div class="template-tag-text">Main Pages</div>
+          </div>
+        </div>
+        <div data-w-id="87a4865f-c78f-5408-fff6-bbbe5c962d56" style="-webkit-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="pages-grid">
+          <a href="/home/home-v1" class:list={["page-card w-inline-block", { "w--current": isCurrent("/home/home-v1") }]} aria-current={isCurrent("/home/home-v1") ? "page" : undefined}>
+            <div class="page-card-content">
+              <div class="page-card-image-block"><img sizes="100vw" srcset="/images/Home-V1-p-500.webp 500w, /images/Home-V1.webp 696w" alt="Slide Image" src="/images/Home-V1.webp" loading="lazy" class="page-card-image"></div>
+              <div class="page-card-text-block">
+                <h2 class="template-card-header">Home V1</h2>
+              </div>
+            </div>
+          </a>
+          <a href="/home/home-v2" class:list={["page-card w-inline-block", { "w--current": isCurrent("/home/home-v2") }]} aria-current={isCurrent("/home/home-v2") ? "page" : undefined}>
+            <div class="page-card-content">
+              <div class="page-card-image-block"><img sizes="100vw" srcset="/images/Home-V2-Preview-p-500.webp 500w, /images/Home-V2-Preview.webp 697w" alt="Home V2 Preview" src="/images/Home-V2-Preview.webp" loading="lazy" class="page-card-image"></div>
+              <div class="page-card-text-block">
+                <h2 class="template-card-header">Home V2</h2>
+              </div>
+            </div>
+          </a>
+          <a href="/about" class:list={["page-card w-inline-block", { "w--current": isCurrent("/about") }]} aria-current={isCurrent("/about") ? "page" : undefined}>
+            <div class="page-card-content">
+              <div class="page-card-image-block"><img sizes="100vw" srcset="/images/About_1-p-500.webp 500w, /images/About_1.webp 697w" alt="About Image" src="/images/About_1.webp" loading="lazy" class="page-card-image"></div>
+              <div class="page-card-text-block">
+                <h2 class="template-card-header">About</h2>
+              </div>
+            </div>
+          </a>
+          <a href="/service" class:list={["page-card w-inline-block", { "w--current": isCurrent("/service") }]} aria-current={isCurrent("/service") ? "page" : undefined}>
+            <div class="page-card-content">
+              <div class="page-card-image-block"><img sizes="100vw" srcset="/images/Service-p-500.webp 500w, /images/Service.webp 697w" alt="Service" src="/images/Service.webp" loading="lazy" class="page-card-image"></div>
+              <div class="page-card-text-block">
+                <h2 class="template-card-header">Services</h2>
+              </div>
+            </div>
+          </a>
+          <a href="/properties" class:list={["page-card w-inline-block", { "w--current": isCurrent("/properties") }]} aria-current={isCurrent("/properties") ? "page" : undefined}>
+            <div class="page-card-content">
+              <div class="page-card-image-block"><img sizes="100vw" srcset="/images/Properties-p-500.webp 500w, /images/Properties.webp 697w" alt="Properties" src="/images/Properties.webp" loading="lazy" class="page-card-image"></div>
+              <div class="page-card-text-block">
+                <h2 class="template-card-header">Properties</h2>
+              </div>
+            </div>
+          </a>
+          <a href="/properties/habiq-residences" class:list={["page-card w-inline-block", { "w--current": isCurrent("/properties/habiq-residences") }]} aria-current={isCurrent("/properties/habiq-residences") ? "page" : undefined}>
+            <div class="page-card-content">
+              <div class="page-card-image-block"><img sizes="100vw" srcset="/images/Properties-Details-p-500.webp 500w, /images/Properties-Details.webp 697w" alt="Properties Details" src="/images/Properties-Details.webp" loading="lazy" class="page-card-image"></div>
+              <div class="page-card-text-block">
+                <h2 class="template-card-header">Properties Details</h2>
+              </div>
+            </div>
+          </a>
+          <a href="/blog" class:list={["page-card w-inline-block", { "w--current": isCurrent("/blog") }]} aria-current={isCurrent("/blog") ? "page" : undefined}>
+            <div class="page-card-content">
+              <div class="page-card-image-block"><img sizes="100vw" srcset="/images/Blog-p-500.webp 500w, /images/Blog.webp 697w" alt="Blog Image" src="/images/Blog.webp" loading="lazy" class="page-card-image"></div>
+              <div class="page-card-text-block">
+                <h2 class="template-card-header">Blogs</h2>
+              </div>
+            </div>
+          </a>
+          <a href="/blogs/green-property" class:list={["page-card w-inline-block", { "w--current": isCurrent("/blogs/green-property") }]} aria-current={isCurrent("/blogs/green-property") ? "page" : undefined}>
+            <div class="page-card-content">
+              <div class="page-card-image-block"><img sizes="100vw" srcset="/images/Blog-Details-p-500.webp 500w, /images/Blog-Details.webp 697w" alt="Blog Details Image" src="/images/Blog-Details.webp" loading="lazy" class="page-card-image"></div>
+              <div class="page-card-text-block">
+                <h2 class="template-card-header">Blog Details</h2>
+              </div>
+            </div>
+          </a>
+          <a href="/agents" class:list={["page-card w-inline-block", { "w--current": isCurrent("/agents") }]} aria-current={isCurrent("/agents") ? "page" : undefined}>
+            <div class="page-card-content">
+              <div class="page-card-image-block"><img sizes="100vw" srcset="/images/Agent-p-500.webp 500w, /images/Agent.webp 697w" alt="Agent Image" src="/images/Agent.webp" loading="lazy" class="page-card-image"></div>
+              <div class="page-card-text-block">
+                <h2 class="template-card-header">Agents</h2>
+              </div>
+            </div>
+          </a>
+          <a href="/team/peter-anthony" class:list={["page-card w-inline-block", { "w--current": isCurrent("/team/peter-anthony") }]} aria-current={isCurrent("/team/peter-anthony") ? "page" : undefined}>
+            <div class="page-card-content">
+              <div class="page-card-image-block"><img sizes="100vw" srcset="/images/Agent-Details-p-500.webp 500w, /images/Agent-Details.webp 697w" alt="Agent Details Image" src="/images/Agent-Details.webp" loading="lazy" class="page-card-image"></div>
+              <div class="page-card-text-block">
+                <h2 class="template-card-header">Agent Details</h2>
+              </div>
+            </div>
+          </a>
+          <a href="/add-property" class:list={["page-card w-inline-block", { "w--current": isCurrent("/add-property") }]} aria-current={isCurrent("/add-property") ? "page" : undefined}>
+            <div class="page-card-content">
+              <div class="page-card-image-block"><img sizes="100vw" srcset="/images/Ad-Property-p-500.webp 500w, /images/Ad-Property.webp 697w" alt="Ad Property Image" src="/images/Ad-Property.webp" loading="lazy" class="page-card-image"></div>
+              <div class="page-card-text-block">
+                <h2 class="template-card-header">Add Property</h2>
+              </div>
+            </div>
+          </a>
+          <a href="/contact" class:list={["page-card w-inline-block", { "w--current": isCurrent("/contact") }]} aria-current={isCurrent("/contact") ? "page" : undefined}>
+            <div class="page-card-content">
+              <div class="page-card-image-block"><img sizes="100vw" srcset="/images/Contact-p-500.webp 500w, /images/Contact.webp 697w" alt="Contact preview" src="/images/Contact.webp" loading="lazy" class="page-card-image"></div>
+              <div class="page-card-text-block">
+                <h2 class="template-card-header">Contact us</h2>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,31 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Navbar from '@/components/global/Navbar.astro';
+import AboutHeroSection from '@/components/sections/about/AboutHeroSection.astro';
+import AboutSection from '@/components/sections/about/AboutSection.astro';
+import StatsSection from '@/components/sections/about/StatsSection.astro';
+import OurDreamSection from '@/components/sections/about/OurDreamSection.astro';
+import TeamSection from '@/components/sections/about/TeamSection.astro';
+import Faq from '@/components/global/Faq.astro';
+import Cta from '@/components/global/Cta.astro';
+import Footer from '@/components/global/Footer.astro';
+
+// Initial states for breakpoint-specific interactions, from the original export.
+const interactionStyles = "@media (min-width:992px) {html.w-mod-js:not(.w-mod-ix) [data-w-id=\"942a1c06-0d8f-d159-dfa1-313a949aa75a\"] {-webkit-transform:translate3d(0, 150%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 150%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 150%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 150%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);}}";
+---
+
+<BaseLayout pageId="67d777773f9be55fbb1b0b47" interactionStyles={interactionStyles}>
+  <div class="main-wrapper">
+    <Navbar />
+    <div class="page-wrapper">
+      <AboutHeroSection />
+      <AboutSection />
+      <StatsSection />
+      <OurDreamSection />
+      <TeamSection />
+      <Faq />
+      <Cta />
+    </div>
+    <Footer />
+  </div>
+</BaseLayout>

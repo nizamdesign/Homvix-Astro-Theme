@@ -1,0 +1,189 @@
+---
+import { getProperties } from '@/lib/cms';
+import { isCurrentPath } from '@/lib/utils';
+
+const isCurrent = (href: string) => isCurrentPath(Astro.url.pathname, href);
+
+const properties = await getProperties();
+// The three V2 slots show the 1st, 2nd and 4th oldest listings, matching the original site.
+const oldest = [...properties].reverse();
+---
+
+<section class="home-v2-property-section">
+  <div class="property-section-gap">
+    <div class="w-layout-blockcontainer main-container small w-container">
+      <div class="home-v2-property-content-wrap">
+        <div class="home-v2-property-content-block">
+          <div data-w-id="40909cca-3b4f-01ef-fc49-06ac3963d7da" style="-webkit-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="home-v2-property-header-content">
+            <div class="section-tag-block">
+              <div class="section-tag">
+                <div class="section-tag-text">Top properties</div>
+              </div>
+            </div>
+            <div class="section-header-block">
+              <div class="title-block width-large">
+                <h2 class="header-large">Explore of our featured Properties today</h2>
+              </div>
+            </div>
+            <div class="button-block">
+              <a href="/properties" class:list={["primary-button border w-inline-block", { "w--current": isCurrent("/properties") }]} aria-current={isCurrent("/properties") ? "page" : undefined}>
+                <div class="button-text">See all properties</div>
+                <div class="button-arrow-block"><img src="/images/Button-Arrrow.svg" loading="lazy" alt="Button Arrrow" class="button-arrow"><img src="/images/Button-Arrrow.svg" loading="lazy" alt="Button Arrrow" class="button-arrow-ab"></div>
+              </a>
+            </div>
+          </div>
+          <div data-w-id="f294aaf9-85a9-b5fc-774c-88b7e75f84c1" style="opacity:0" class="home-v2-property-cards">
+            <div data-w-id="688a2385-b890-e1ea-3259-4f7bcb0a1619" class="properties-sticky-block">
+              <div class="home-v2-cms-property-list-wrap _1 w-dyn-list">
+{[oldest[0]].filter(Boolean).length > 0 ? (
+<div role="list" class="home-v2-property-cms-list-block w-dyn-items">
+{[oldest[0]].filter(Boolean).map((item) => (
+<div role="listitem" class="home-v2-property-cms-list-item w-dyn-item">
+                    <a href={`/properties/${item.slug}`} class="properties-card-v2 w-inline-block">
+                      <div class="properties-card-v2-content">
+                        <div class="properties-v2-info-card">
+                          <div class="properties-v2-info-header">
+                            <h3 class="header-medium">{item.title}</h3>
+                          </div>
+                          <div class="property-location-block"><img src="/images/Location-Icon.svg" loading="lazy" alt="Location Icon" class="property-location-icon">
+                            <div class="body-text-default">{item.location}</div>
+                          </div>
+                          <div class="property-card-features">
+                            <div class="property-features-block"><img src={item.bedrooms?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                              <div class="property-feature-value">
+                                <div class="body-text-small opcaity-100">Beds:</div>
+                                <div class="body-text-small opcaity-100">{item.bedrooms?.value}</div>
+                              </div>
+                            </div>
+                            <div class="property-features-block"><img src={item.bathrooms?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                              <div class="property-feature-value">
+                                <div class="body-text-small opcaity-100">Baths:</div>
+                                <div class="body-text-small opcaity-100">{item.bathrooms?.value}</div>
+                              </div>
+                            </div>
+                            <div class="property-features-block"><img src={item.area?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                              <div class="property-feature-value">
+                                <div class="body-text-small opcaity-100">{item.area?.value}</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div style={item.image ? `background-image:url("${item.image.url}")` : undefined} class="properties-bg-image"></div>
+                    </a>
+                  </div>
+))}
+</div>
+) : (
+<div class="w-dyn-empty">
+                  <div>No items found.</div>
+                </div>
+)}
+</div>
+              <div class="home-v2-cms-property-list-wrap _2 w-dyn-list">
+{[oldest[1]].filter(Boolean).length > 0 ? (
+<div role="list" class="home-v2-property-cms-list-block w-dyn-items">
+{[oldest[1]].filter(Boolean).map((item) => (
+<div role="listitem" class="home-v2-property-cms-list-item w-dyn-item">
+                    <a href={`/properties/${item.slug}`} class="properties-card-v2 w-inline-block">
+                      <div class="properties-card-v2-content">
+                        <div class="properties-v2-info-card">
+                          <div class="properties-v2-info-header">
+                            <h3 class="header-medium">{item.title}</h3>
+                          </div>
+                          <div class="property-location-block"><img src="/images/Location-Icon.svg" loading="lazy" alt="Location Icon" class="property-location-icon">
+                            <div class="body-text-default">{item.location}</div>
+                          </div>
+                          <div class="property-card-features">
+                            <div class="property-features-block"><img src={item.bedrooms?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                              <div class="property-feature-value">
+                                <div class="body-text-small opcaity-100">Beds:</div>
+                                <div class="body-text-small opcaity-100">{item.bedrooms?.value}</div>
+                              </div>
+                            </div>
+                            <div class="property-features-block"><img src={item.bathrooms?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                              <div class="property-feature-value">
+                                <div class="body-text-small opcaity-100">Baths:</div>
+                                <div class="body-text-small opcaity-100">{item.bathrooms?.value}</div>
+                              </div>
+                            </div>
+                            <div class="property-features-block"><img src={item.area?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                              <div class="property-feature-value">
+                                <div class="body-text-small opcaity-100">{item.area?.value}</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div style={item.image ? `background-image:url("${item.image.url}")` : undefined} class="properties-bg-image"></div>
+                    </a>
+                  </div>
+))}
+</div>
+) : (
+<div class="w-dyn-empty">
+                  <div>No items found.</div>
+                </div>
+)}
+</div>
+              <div class="home-v2-cms-property-list-wrap _3 w-dyn-list">
+{[oldest[3]].filter(Boolean).length > 0 ? (
+<div role="list" class="home-v2-property-cms-list-block w-dyn-items">
+{[oldest[3]].filter(Boolean).map((item) => (
+<div role="listitem" class="home-v2-property-cms-list-item w-dyn-item">
+                    <a href={`/properties/${item.slug}`} class="properties-card-v2 w-inline-block">
+                      <div class="properties-card-v2-content">
+                        <div class="properties-v2-info-card">
+                          <div class="properties-v2-info-header">
+                            <h3 class="header-medium">{item.title}</h3>
+                          </div>
+                          <div class="property-location-block"><img src="/images/Location-Icon.svg" loading="lazy" alt="Location Icon" class="property-location-icon">
+                            <div class="body-text-default">{item.location}</div>
+                          </div>
+                          <div class="property-card-features-v2">
+                            <div class="property-features-block"><img src={item.bedrooms?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                              <div class="property-feature-value">
+                                <div class="body-text-small opcaity-100">Beds:</div>
+                                <div class="body-text-small opcaity-100">{item.bedrooms?.value}</div>
+                              </div>
+                            </div>
+                            <div class="property-features-block"><img src={item.bathrooms?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                              <div class="property-feature-value">
+                                <div class="body-text-small opcaity-100">Baths:</div>
+                                <div class="body-text-small opcaity-100">{item.bathrooms?.value}</div>
+                              </div>
+                            </div>
+                            <div class="property-features-block"><img src={item.area?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                              <div class="property-feature-value">
+                                <div class="body-text-small opcaity-100">{item.area?.value}</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div style={item.image ? `background-image:url("${item.image.url}")` : undefined} class="properties-bg-image"></div>
+                    </a>
+                  </div>
+))}
+</div>
+) : (
+<div class="w-dyn-empty">
+                  <div>No items found.</div>
+                </div>
+)}
+</div>
+            </div>
+            <div class="home-v2-property-button-content">
+              <div class="button-block">
+                <a data-w-id="b6fce685-d165-2336-510d-df9ccbbbb560" href="/properties" class:list={["primary-button border w-inline-block", { "w--current": isCurrent("/properties") }]} aria-current={isCurrent("/properties") ? "page" : undefined}>
+                  <div class="button-text">See all properties</div>
+                  <div class="button-arrow-block"><img src="/images/Button-Arrrow.svg" loading="lazy" style="-webkit-transform:translate3d(0%, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0%, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0%, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0%, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" alt="Button Arrrow" class="button-arrow"><img src="/images/Button-Arrrow.svg" loading="lazy" style="-webkit-transform:translate3d(-100%, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(-100%, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(-100%, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(-100%, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" alt="Button Arrrow" class="button-arrow-ab"></div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

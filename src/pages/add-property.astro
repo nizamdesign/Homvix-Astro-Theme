@@ -1,0 +1,20 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Navbar from '@/components/global/Navbar.astro';
+import AddPropertyHeroSection from '@/components/sections/add-property/AddPropertyHeroSection.astro';
+import AddPropertySection from '@/components/sections/add-property/AddPropertySection.astro';
+import Cta from '@/components/global/Cta.astro';
+import Footer from '@/components/global/Footer.astro';
+---
+
+<BaseLayout pageId="67db73cfa46020a26ca246f8">
+  <div class="page-wrapper">
+    <Navbar />
+    <div class="main-wrapper">
+      <AddPropertyHeroSection />
+      <AddPropertySection />
+      <Cta />
+    </div>
+    <Footer />
+  </div>
+</BaseLayout>

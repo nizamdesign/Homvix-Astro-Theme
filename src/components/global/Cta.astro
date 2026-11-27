@@ -1,0 +1,30 @@
+---
+import { isCurrentPath } from '@/lib/utils';
+
+const isCurrent = (href: string) => isCurrentPath(Astro.url.pathname, href);
+---
+
+<section class="cta realitive overflow-none">
+  <div class="cta-main">
+    <div class="w-layout-blockcontainer main-container w-container">
+      <div class="cta-content-wrap">
+        <div class="cta-content-block">
+          <div class="cta-header-content">
+            <div data-w-id="dd57278d-ec4d-3a39-0cdf-e5cb42918097" class="section-header-block align-center">
+              <div class="title-block width-medium-cta">
+                <h2 class="header-large color-white">Find your prefect property today. contact us for expert real estate guidance.</h2>
+              </div>
+              <div class="button-block space-medium">
+                <a data-w-id="dd57278d-ec4d-3a39-0cdf-e5cb4291809c" href="/contact" class:list={["primary-button w-inline-block", { "w--current": isCurrent("/contact") }]} aria-current={isCurrent("/contact") ? "page" : undefined}>
+                  <div class="button-text">Contact us</div>
+                  <div class="button-arrow-block"><img src="/images/Button-Arrrow.svg" loading="lazy" alt="Button Arrrow" class="button-arrow"><img src="/images/Button-Arrrow.svg" loading="lazy" alt="Button Arrrow" class="button-arrow-ab"></div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div data-w-id="96710ab0-48bb-3b5a-b26d-07ac6f12b8bb" class="cta-bg"></div>
+</section>

@@ -1,0 +1,46 @@
+---
+import type { BlogEntry } from '@/lib/cms';
+
+interface Props {
+  blog: BlogEntry;
+}
+
+const { blog } = Astro.props;
+---
+
+<section class="blog-details-hero">
+  <div class="blog-details-hero-gap">
+    <div class="w-layout-blockcontainer main-container small w-container">
+      <div class="blog-details-content-wrap">
+        <div data-w-id="f46253e1-0706-0ea3-f6d0-665be14209dd" style="-webkit-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="blog-details-content-block">
+          <div class="blog-details-header-content">
+            <div class="section-header-block">
+              <div class="title-block">
+                <h1 class="display-header">{blog.title}</h1>
+              </div>
+            </div>
+          </div>
+          <div style={blog.image ? `background-image:url("${blog.image.url}")` : undefined} class="blog-details-image-block">
+            <div class="blog-details-info-block">
+              <div class="blog-details-info-content">
+                <div class="blog-details-info">
+                  <div class="body-text-default color-white">{blog.dateLabel}</div>
+                  <div class="circle brand"></div>
+                  <div class="body-text-default color-white">{blog.category}</div>
+                  <div class="circle brand"></div>
+                  <div class="body-text-default color-white">{blog.readTime}</div>
+                </div>
+                <div class="blog-writer-info"><img src={blog.author?.avatar?.url} loading="lazy" alt="" class="blog-writer-image">
+                  <div class="blog-writer-text-block">
+                    <div class="blog-writer-name">{blog.author?.name}</div>
+                    <div class="body-text-small color-white">{blog.author?.designation}</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

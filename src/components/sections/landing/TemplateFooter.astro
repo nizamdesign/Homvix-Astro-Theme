@@ -1,0 +1,32 @@
+---
+import { isCurrentPath } from '@/lib/utils';
+
+const isCurrent = (href: string) => isCurrentPath(Astro.url.pathname, href);
+---
+
+<section data-w-id="b809add8-21ee-ffb9-6ada-747c8bf45e73" class="template-footer">
+  <div class="template-footer-content-wrap">
+    <div class="template-footer-content-block">
+      <div data-w-id="b809add8-21ee-ffb9-6ada-747c8bf45e76" style="-webkit-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="template-footer-header-content">
+        <div class="template-footer-header">Need a Custom Solution? <br>Hire an Astro Expert</div>
+        <a href="https://glimix.studio/" class="template-page-button w-inline-block">
+          <div class="button-text-small">Leave a Request</div>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="template-brand-text">
+    <div class="template-footer-utility-page-link">
+      <a href="/utility/license" class:list={["template-utility-link-text", { "w--current": isCurrent("/utility/license") }]} aria-current={isCurrent("/utility/license") ? "page" : undefined}>Licenses</a>
+      <a href="/utility/style-guide" class:list={["template-utility-link-text", { "w--current": isCurrent("/utility/style-guide") }]} aria-current={isCurrent("/utility/style-guide") ? "page" : undefined}>Style Guide</a>
+      <a href="/utility/changelog" class:list={["template-utility-link-text", { "w--current": isCurrent("/utility/changelog") }]} aria-current={isCurrent("/utility/changelog") ? "page" : undefined}>Changelog</a>
+    </div><img loading="lazy" src="/images/Homvix-Footer.svg" alt="Homvix Footer Image" class="template-brand-text-image">
+  </div>
+  <div class="template-footer-bg-block"></div>
+  <div class="template-footer-text-block">
+    <div class="sales-footer-bottom-text-block">
+      <p class="sales-footer-bottom-text">© Copyright 2025 All Rights Reserved by <a href="https://glimix.studio/" target="_blank" class="sales-footer-link">Glimix studio</a>
+      </p>
+    </div>
+  </div>
+</section>

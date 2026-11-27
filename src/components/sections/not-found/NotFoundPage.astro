@@ -1,0 +1,25 @@
+---
+import { isCurrentPath } from '@/lib/utils';
+
+const isCurrent = (href: string) => isCurrentPath(Astro.url.pathname, href);
+---
+
+<div class="_404-page">
+  <div class="w-layout-blockcontainer template-container w-container">
+    <div data-w-id="67d9a315d7d0b7a91a26a78000000000000b" style="-webkit-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="_404-content">
+      <div class="_404-image-block"><img src="/images/404.svg" loading="lazy" width="401" alt="404 Image" class="_404-image"></div>
+      <div class="title-block">
+        <h2 class="header-large">Oops! Page not found</h2>
+      </div>
+      <div class="summery-block margin-small">
+        <p class="body-text-default">Oops! It seems like you&#x27;ve ventured into uncharted territory. The page you&#x27;re looking for might have been moved, deleted, or never existed. Don&#x27;t worry; let&#x27;s get you back on track.</p>
+      </div>
+      <div class="button-block space-small">
+        <a href="/home/home-v1" class:list={["primary-button border w-inline-block", { "w--current": isCurrent("/home/home-v1") }]} aria-current={isCurrent("/home/home-v1") ? "page" : undefined}>
+          <div class="button-text">Back To Home</div>
+          <div class="button-arrow-block"><img src="/images/Button-Arrrow.svg" loading="lazy" alt="Button Arrrow" class="button-arrow"><img src="/images/Button-Arrrow.svg" loading="lazy" alt="Button Arrrow" class="button-arrow-ab"></div>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>

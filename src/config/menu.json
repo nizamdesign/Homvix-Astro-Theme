@@ -1,0 +1,73 @@
+{
+  "main": [
+    { "name": "Home", "url": "/home/home-v1" },
+    { "name": "About", "url": "/about" },
+    { "name": "Services", "url": "/service" },
+    { "name": "Properties", "url": "/properties" },
+    { "name": "Blog", "url": "/blog" }
+  ],
+  "dropdown": {
+    "name": "Pages",
+    "groups": [
+      {
+        "title": "Pages",
+        "links": [
+          { "name": "Home V1", "url": "/home/home-v1" },
+          { "name": "Home V2", "url": "/home/home-v2" },
+          { "name": "About us", "url": "/about" },
+          { "name": "Services", "url": "/service" },
+          { "name": "Contact us", "url": "/contact" },
+          { "name": "Agents", "url": "/agents" },
+          { "name": "Properties", "url": "/properties" },
+          { "name": "Blog", "url": "/blog" },
+          { "name": "Add property", "url": "/add-property" }
+        ]
+      },
+      {
+        "title": "CMS pages",
+        "links": [
+          { "name": "Agent details", "url": "/team/peter-anthony" },
+          { "name": "Properties details", "url": "/properties/habiq-residences" },
+          { "name": "Blog Details", "url": "/blogs/green-property" }
+        ]
+      },
+      {
+        "title": "Utility pages",
+        "links": [
+          { "name": "Licenses", "url": "/utility/license" },
+          { "name": "Style guide", "url": "/utility/style-guide" },
+          { "name": "Changelog", "url": "/utility/changelog" },
+          { "name": "401", "url": "/401" },
+          { "name": "404", "url": "/404" }
+        ]
+      }
+    ]
+  },
+  "after_dropdown": [{ "name": "Agents", "url": "/agents" }],
+  "button": { "name": "Contact us", "url": "/contact" },
+  "footer": [
+    [
+      { "name": "Home V1", "url": "/home/home-v1" },
+      { "name": "Home V2", "url": "/home/home-v2" },
+      { "name": "About", "url": "/about" },
+      { "name": "Services", "url": "/service" },
+      { "name": "Properties", "url": "/properties" },
+      { "name": "Blog", "url": "/blog" }
+    ],
+    [
+      { "name": "Agent", "url": "/agents" },
+      { "name": "Contact", "url": "/contact" },
+      { "name": "Properties details", "url": "/properties/habiq-residences" },
+      { "name": "Blog details", "url": "/blogs/green-property" },
+      { "name": "Agent details", "url": "/team/peter-anthony" },
+      { "name": "Add property", "url": "/add-property" }
+    ],
+    [
+      { "name": "License", "url": "/utility/license" },
+      { "name": "Style guide", "url": "/utility/style-guide" },
+      { "name": "Changelog", "url": "/utility/changelog" },
+      { "name": "401", "url": "/401" },
+      { "name": "404", "url": "/404" }
+    ]
+  ]
+}

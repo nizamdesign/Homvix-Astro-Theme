@@ -1,0 +1,28 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Navbar from '@/components/global/Navbar.astro';
+import BlogDetailsHero from '@/components/sections/blog-details/BlogDetailsHero.astro';
+import BlogDetailsSection from '@/components/sections/blog-details/BlogDetailsSection.astro';
+import Cta from '@/components/global/Cta.astro';
+import Footer from '@/components/global/Footer.astro';
+import { getBlogs } from '@/lib/cms';
+
+export async function getStaticPaths() {
+  const entries = await getBlogs();
+  return entries.map((blog) => ({ params: { slug: blog.slug }, props: { blog } }));
+}
+
+const { blog } = Astro.props;
+---
+
+<BaseLayout pageId="67d6a0c481c2dd042f3c7a8a" title={blog.title} description={undefined} image={blog.image?.url} type="article">
+  <div class="page-wrapper">
+    <Navbar />
+    <div class="main-wrapper">
+      <BlogDetailsHero blog={blog} />
+      <BlogDetailsSection blog={blog} />
+      <Cta />
+    </div>
+    <Footer />
+  </div>
+</BaseLayout>

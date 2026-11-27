@@ -1,0 +1,57 @@
+---
+import { getBlogs } from '@/lib/cms';
+
+const blogs = await getBlogs();
+const featured = blogs.filter((b) => b.featured).slice(0, 1);
+const others = blogs.filter((b) => !b.featured);
+---
+
+<section class="blog-section">
+  <div class="blog-section-gap">
+    <div class="w-layout-blockcontainer main-container w-container">
+      <div class="blog-section-content-wrap">
+        <div class="blog-section-content-block">
+          <div class="all-blog-header-content">
+            <div class="section-tag-block">
+              <div class="section-tag">
+                <div class="section-tag-text">All blogs</div>
+              </div>
+            </div>
+            <div class="section-header-block">
+              <div class="title-block width-1100px">
+                <h2 class="header-large">All blogs &amp; resources for smart buyers &amp; sellers</h2>
+              </div>
+            </div>
+          </div>
+          <div class="blog-card-cms-wrap w-dyn-list">
+{others.length > 0 ? (
+<div role="list" class="blog-card-cms-list w-dyn-items">
+{others.map((item) => (
+<div role="listitem" class="blog-card-individual-item w-dyn-item">
+                <div class="blog-card-individual-card">
+                  <div class="blog-card-content">
+                    <a href={`/blogs/${item.slug}`} class="blog-card-image-block w-inline-block"><img loading="lazy" src={item.image?.url} srcset={item.image?.srcset} sizes={item.image?.srcset ? "(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px" : undefined} alt="Blog Image" class="blog-card-image"></a>
+                    <div class="blog-card-text-content">
+                      <div class="blog-card-info"><img loading="lazy" src="/images/Calender.svg" alt="Calender" class="blog-card-calender-icon">
+                        <div class="body-text-default">{item.dateLabel}</div>
+                      </div>
+                      <a href={`/blogs/${item.slug}`} class="blog-card-header w-inline-block">
+                        <div class="blog-text">{item.title}</div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+))}
+</div>
+) : (
+<div class="w-dyn-empty">
+              <div>No items found.</div>
+            </div>
+)}
+</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

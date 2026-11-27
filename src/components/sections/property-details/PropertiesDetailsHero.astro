@@ -1,0 +1,26 @@
+---
+import type { PropertyEntry } from '@/lib/cms';
+
+interface Props {
+  property: PropertyEntry;
+}
+
+const { property } = Astro.props;
+---
+
+<section class="properties-details-hero">
+  <div class="properties-details-hero-gap">
+    <div class="w-layout-blockcontainer main-container w-container">
+      <div data-w-id="47c748c3-37cf-4ab7-421f-20c8b50603a8" style="-webkit-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="properties-details-hero-content">
+        <div class="properties-details-hero-header-content">
+          <div class="section-header-block">
+            <div class="title-block width-small">
+              <h1 class="display-header">{property.title}</h1>
+            </div>
+          </div>
+        </div>
+        <div class="properties-details-hero-image-block"><img src={property.image?.url} srcset={property.image?.srcset} sizes={property.image?.srcset ? "(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px" : undefined} loading="lazy" style="-webkit-transform:translate3d(0, 0, 0) scale3d(1.8, 1.8, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1.8, 1.8, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1.8, 1.8, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1.8, 1.8, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" data-w-id="5e3e0ffc-730e-9bf5-7d47-fee0e7d32a0e" alt="" class="properties-details-hero-image"></div>
+      </div>
+    </div>
+  </div>
+</section>

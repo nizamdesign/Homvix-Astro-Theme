@@ -1,0 +1,26 @@
+{
+  "name": "homvix-astro",
+  "type": "module",
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "check": "astro check",
+    "export:demo": "node scripts/export-demo-content.mjs"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.6",
+    "astro": "^7.4.13",
+    "marked": "^16.4.2"
+  },
+  "description": "Homvix real estate theme for Astro, with Strapi CMS for properties, agents and blog posts.",
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^6.0.3"
+  }
+}

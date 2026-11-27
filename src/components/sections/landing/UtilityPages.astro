@@ -1,0 +1,62 @@
+---
+import { isCurrentPath } from '@/lib/utils';
+
+const isCurrent = (href: string) => isCurrentPath(Astro.url.pathname, href);
+---
+
+<section id="Utility-Page" class="utility-pages">
+  <div class="w-layout-blockcontainer template-page-container w-container">
+    <div class="pages-content-wrap">
+      <div class="pages-content-block">
+        <div data-w-id="b72eb79b-21a3-09fa-1db3-63a74af9279d" style="-webkit-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="template-page-tag-block">
+          <div class="template-tag">
+            <div class="template-tag-text">Utility Pages</div>
+          </div>
+        </div>
+        <div data-w-id="b72eb79b-21a3-09fa-1db3-63a74af927a1" style="-webkit-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="pages-grid">
+          <a href="/utility/style-guide" class:list={["page-card w-inline-block", { "w--current": isCurrent("/utility/style-guide") }]} aria-current={isCurrent("/utility/style-guide") ? "page" : undefined}>
+            <div class="page-card-content">
+              <div class="page-card-image-block"><img sizes="100vw" srcset="/images/Style-guide_1-p-500.webp 500w, /images/Style-guide_1.webp 696w" alt="Style guide Preview
+" src="/images/Style-guide_1.webp" loading="lazy" class="page-card-image"></div>
+              <div class="page-card-text-block">
+                <h2 class="template-card-header">Style Guide</h2>
+              </div>
+            </div>
+          </a>
+          <a href="/utility/license" class:list={["page-card w-inline-block", { "w--current": isCurrent("/utility/license") }]} aria-current={isCurrent("/utility/license") ? "page" : undefined}>
+            <div class="page-card-content">
+              <div class="page-card-image-block"><img sizes="100vw" srcset="/images/License-p-500.webp 500w, /images/License.webp 696w" alt="License Preview Image" src="/images/License.webp" loading="lazy" class="page-card-image"></div>
+              <div class="page-card-text-block">
+                <h2 class="template-card-header">License</h2>
+              </div>
+            </div>
+          </a>
+          <a href="/utility/changelog" class:list={["page-card w-inline-block", { "w--current": isCurrent("/utility/changelog") }]} aria-current={isCurrent("/utility/changelog") ? "page" : undefined}>
+            <div class="page-card-content">
+              <div class="page-card-image-block"><img sizes="100vw" srcset="/images/Changelog-p-500.webp 500w, /images/Changelog.webp 696w" alt="Changelog preview" src="/images/Changelog.webp" loading="lazy" class="page-card-image"></div>
+              <div class="page-card-text-block">
+                <h2 class="template-card-header">Changelog</h2>
+              </div>
+            </div>
+          </a>
+          <a href="/404" class:list={["page-card w-inline-block", { "w--current": isCurrent("/404") }]} aria-current={isCurrent("/404") ? "page" : undefined}>
+            <div class="page-card-content">
+              <div class="page-card-image-block"><img sizes="100vw" srcset="/images/404-Image-p-500.webp 500w, /images/404-Image.webp 696w" alt="404 Image" src="/images/404-Image.webp" loading="lazy" class="page-card-image"></div>
+              <div class="page-card-text-block">
+                <h2 class="template-card-header">404</h2>
+              </div>
+            </div>
+          </a>
+          <a href="/401" class:list={["page-card w-inline-block", { "w--current": isCurrent("/401") }]} aria-current={isCurrent("/401") ? "page" : undefined}>
+            <div class="page-card-content">
+              <div class="page-card-image-block"><img sizes="100vw" srcset="/images/401-p-500.webp 500w, /images/401.webp 696w" alt="401" src="/images/401.webp" loading="lazy" class="page-card-image"></div>
+              <div class="page-card-text-block">
+                <h2 class="template-card-header">Password protected</h2>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

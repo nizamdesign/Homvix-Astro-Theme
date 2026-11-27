@@ -1,0 +1,68 @@
+---
+import { getBlogs } from '@/lib/cms';
+import { isCurrentPath } from '@/lib/utils';
+
+const isCurrent = (href: string) => isCurrentPath(Astro.url.pathname, href);
+
+const blogs = await getBlogs();
+---
+
+<section class="our-blog-section">
+  <div class="section-padding-medium">
+    <div class="w-layout-blockcontainer main-container w-container">
+      <div class="blog-content-wrap">
+        <div class="blog-content-block">
+          <div data-w-id="925b2aca-ec2a-2f73-1606-05fcf2b7dc65" style="-webkit-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="blog-header-content">
+            <div class="section-tag-block">
+              <div class="section-tag">
+                <div class="section-tag-text">Our Blogs</div>
+              </div>
+            </div>
+            <div class="section-header-block">
+              <div class="title-block max-width-1047px">
+                <h2 class="header-large">Stay informed with the latest real estate insights</h2>
+              </div>
+            </div>
+          </div>
+          <div data-w-id="75890ffb-8987-8bb4-1cfc-1cf30d29ec1c" style="-webkit-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="blog-cards">
+            <div class="blog-card-cms-wrap w-dyn-list">
+{blogs.slice(0, 3).length > 0 ? (
+<div role="list" class="blog-card-cms-list w-dyn-items">
+{blogs.slice(0, 3).map((item) => (
+<div role="listitem" class="blog-card-individual-item w-dyn-item">
+                  <div class="blog-card-individual-card">
+                    <div class="blog-card-content">
+                      <a href={`/blogs/${item.slug}`} class="blog-card-image-block w-inline-block"><img src={item.image?.url} srcset={item.image?.srcset} sizes={item.image?.srcset ? "(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px" : undefined} loading="lazy" alt="Blog Image" height="Auto" class="blog-card-image"></a>
+                      <div class="blog-card-text-content">
+                        <div class="blog-card-info"><img src="/images/Calender.svg" loading="lazy" alt="Calender" class="blog-card-calender-icon">
+                          <div class="body-text-default">{item.dateLabel}</div>
+                        </div>
+                        <a href={`/blogs/${item.slug}`} class="blog-card-header w-inline-block">
+                          <div class="blog-text">{item.title}</div>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+))}
+</div>
+) : (
+<div class="w-dyn-empty">
+                <div>No items found.</div>
+              </div>
+)}
+</div>
+            <div class="blog-section-button-content">
+              <div class="button-block">
+                <a data-w-id="e81aefe2-eb80-2fab-8e99-6fd868d3e6a6" href="/blog" class:list={["primary-button border w-inline-block", { "w--current": isCurrent("/blog") }]} aria-current={isCurrent("/blog") ? "page" : undefined}>
+                  <div class="button-text">See all blogs</div>
+                  <div class="button-arrow-block"><img src="/images/Button-Arrrow.svg" loading="lazy" style="-webkit-transform:translate3d(0%, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0%, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0%, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0%, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" alt="Button Arrrow" class="button-arrow"><img src="/images/Button-Arrrow.svg" loading="lazy" style="-webkit-transform:translate3d(-100%, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(-100%, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(-100%, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(-100%, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" alt="Button Arrrow" class="button-arrow-ab"></div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

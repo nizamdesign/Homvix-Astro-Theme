@@ -1,0 +1,47 @@
+---
+import { getBlogs } from '@/lib/cms';
+
+const blogs = await getBlogs();
+const featured = blogs.filter((b) => b.featured).slice(0, 1);
+const others = blogs.filter((b) => !b.featured);
+---
+
+<section class="feature-blog">
+  <div class="section-padding-medium">
+    <div class="w-layout-blockcontainer main-container w-container">
+      <div class="feature-blog-content-wrap">
+        <div data-w-id="d2323610-07f3-29f7-e792-781939dfea56" style="-webkit-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="feature-blog-content-block">
+          <div class="section-tag-block">
+            <div class="section-tag">
+              <div class="section-tag-text">Featured Articles</div>
+            </div>
+          </div>
+          <div class="feature-cms-card-wrap w-dyn-list">
+{featured.length > 0 ? (
+<div role="list" class="feature-cms-card-block w-dyn-items">
+{featured.map((item) => (
+<div role="listitem" class="feature-cms-card w-dyn-item">
+                <div class="feature-blog-card">
+                  <div class="feature-blog-card-content">
+                    <a href={`/blogs/${item.slug}`} class="feature-blog-header-block w-inline-block">
+                      <div class="title-block width-large">
+                        <h2 class="feature-title">{item.title}</h2>
+                      </div>
+                    </a>
+                    <a href={`/blogs/${item.slug}`} class="feature-blog-image-block w-inline-block"><img src={item.image?.url} srcset={item.image?.srcset} sizes={item.image?.srcset ? "(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px" : undefined} loading="lazy" alt="Blog Image" class="feature-blog-image"></a>
+                  </div>
+                </div>
+              </div>
+))}
+</div>
+) : (
+<div class="w-dyn-empty">
+              <div>No items found.</div>
+            </div>
+)}
+</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

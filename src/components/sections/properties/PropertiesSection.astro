@@ -1,0 +1,64 @@
+---
+import { getProperties } from '@/lib/cms';
+
+const properties = await getProperties();
+---
+
+<section class="properties-section">
+  <div class="properties-section-gap">
+    <div class="w-layout-blockcontainer main-container w-container">
+      <div class="porperties-content-wrap">
+        <div data-w-id="cebc1c15-f583-2190-d5f3-07ff3a247e6f" style="opacity:0" class="properties-content-block">
+          <div class="properties-cms-card-list-wrap w-dyn-list">
+{properties.length > 0 ? (
+<div role="list" class="properties-cms-card-list w-dyn-items">
+{properties.map((item) => (
+<div role="listitem" class="properties-cms-card-item w-dyn-item">
+                <div class="property-individual-card">
+                  <div class="property-card-content">
+                    <a href={`/properties/${item.slug}`} class="property-image-block w-inline-block"><img src={item.image?.url} srcset={item.image?.srcset} sizes={item.image?.srcset ? "(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px" : undefined} loading="lazy" alt="Property Image" class="property-image"></a>
+                    <div class="property-card-header-block">
+                      <a href={`/properties/${item.slug}`} class="property-card-header-link w-inline-block">
+                        <div class="title-block">
+                          <div class="properties-features-header">{item.title}</div>
+                        </div>
+                      </a>
+                      <div class="property-location-block"><img src="/images/Location-Icon.svg" loading="lazy" alt="Location Icon" class="property-location-icon">
+                        <div class="body-text-default">{item.location}</div>
+                      </div>
+                    </div>
+                    <div class="property-card-features">
+                      <div class="property-features-block"><img src={item.bedrooms?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                        <div class="property-feature-value">
+                          <div class="body-text-small opcaity-100">Beds:</div>
+                          <div class="body-text-small opcaity-100">{item.bedrooms?.value}</div>
+                        </div>
+                      </div>
+                      <div class="property-features-block"><img src={item.bathrooms?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                        <div class="property-feature-value">
+                          <div class="body-text-small opcaity-100">Baths:</div>
+                          <div class="body-text-small opcaity-100">{item.bathrooms?.value}</div>
+                        </div>
+                      </div>
+                      <div class="property-features-block"><img src={item.area?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                        <div class="property-feature-value">
+                          <div class="body-text-small opcaity-100">{item.area?.value}</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+))}
+</div>
+) : (
+<div class="w-dyn-empty">
+              <div>No items found.</div>
+            </div>
+)}
+</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

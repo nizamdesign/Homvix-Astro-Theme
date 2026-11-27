@@ -1,0 +1,554 @@
+{
+  "teamMembers": [
+    {
+      "slug": "david-backham",
+      "name": "David backham",
+      "designation": "Senior real estate consultant",
+      "email": "agent@gmail.com",
+      "phone": "0123456789",
+      "bio": "David Backham is a highly experienced real estate professional specializing in residential, luxury homes. With 10+ years of experience, they have successfully helped clients buy, sell, and invest in real estate with ease and confidence.",
+      "image": "Team Member 9.webp",
+      "createdOn": "2025-03-16T06:33:55.000Z"
+    },
+    {
+      "slug": "robert-lee",
+      "name": "Robert lee",
+      "designation": "Property strategist",
+      "email": "agent@gmail.com",
+      "phone": "0123456789",
+      "bio": "Robert Lee is a highly experienced real estate professional specializing in residential, luxury homes. With 10+ years of experience, they have successfully helped clients buy, sell, and invest in real estate with ease and confidence.",
+      "image": "Team Member 8.webp",
+      "createdOn": "2025-03-16T06:36:07.000Z"
+    },
+    {
+      "slug": "john-paul",
+      "name": "John paul",
+      "designation": "Neighborhood navigator",
+      "email": "agent@gmail.com",
+      "phone": "0123456789",
+      "bio": "John Paul is a highly experienced real estate professional specializing in residential, luxury homes. With 10+ years of experience, they have successfully helped clients buy, sell, and invest in real estate with ease and confidence.",
+      "image": "Team Member 7.webp",
+      "createdOn": "2025-03-16T06:36:31.000Z"
+    },
+    {
+      "slug": "william-henry",
+      "name": "William henry",
+      "designation": "Relocation expert",
+      "email": "agent@gmail.com",
+      "phone": "0123456789",
+      "bio": "William Henry is a highly experienced real estate professional specializing in residential, luxury homes. With 10+ years of experience, they have successfully helped clients buy, sell, and invest in real estate with ease and confidence.",
+      "image": "Team Member 6.webp",
+      "createdOn": "2025-03-16T06:36:45.000Z"
+    },
+    {
+      "slug": "paul-michael",
+      "name": "Paul michael",
+      "designation": "Real estate matchmaker",
+      "email": "agent@gmail.com",
+      "phone": "0123456789",
+      "bio": "Paul Michael is a highly experienced real estate professional specializing in residential, luxury homes. With 10+ years of experience, they have successfully helped clients buy, sell, and invest in real estate with ease and confidence.",
+      "image": "Team Member 5.webp",
+      "createdOn": "2025-03-16T06:38:04.000Z"
+    },
+    {
+      "slug": "charles-joseph",
+      "name": "Charles joseph",
+      "designation": "Property tech advisor",
+      "email": "agent@gmail.com",
+      "phone": "0123456789",
+      "bio": "Charles Joseph is a highly experienced real estate professional specializing in residential, luxury homes. With 10+ years of experience, they have successfully helped clients buy, sell, and invest in real estate with ease and confidence.",
+      "image": "Team Member 4.webp",
+      "createdOn": "2025-03-16T06:38:19.000Z"
+    },
+    {
+      "slug": "george-allen",
+      "name": "George allen",
+      "designation": "The innovation agent",
+      "email": "agent@gmail.com",
+      "phone": "0123456789",
+      "bio": "George Allen is a highly experienced real estate professional specializing in residential, luxury homes. With 10+ years of experience, they have successfully helped clients buy, sell, and invest in real estate with ease and confidence.",
+      "image": "Team Member 3.webp",
+      "createdOn": "2025-03-16T06:38:30.000Z"
+    },
+    {
+      "slug": "richard-wayne",
+      "name": "Richard wayne",
+      "designation": "The deal closer",
+      "email": "agent@gmail.com",
+      "phone": "0123456789",
+      "bio": "Richard Wayne is a highly experienced real estate professional specializing in residential, luxury homes. With 10+ years of experience, they have successfully helped clients buy, sell, and invest in real estate with ease and confidence.",
+      "image": "Team Member 2.webp",
+      "createdOn": "2025-03-16T06:38:41.000Z"
+    },
+    {
+      "slug": "peter-anthony",
+      "name": "Peter anthony",
+      "designation": "Next-Gen realtor",
+      "email": "agent@gmail.com",
+      "phone": "0123456789",
+      "bio": "Peter Anthony is a highly experienced real estate professional specializing in residential, luxury homes. With 10+ years of experience, they have successfully helped clients buy, sell, and invest in real estate with ease and confidence.",
+      "image": "Team Member 1.webp",
+      "createdOn": "2025-03-16T06:38:57.000Z"
+    }
+  ],
+  "properties": [
+    {
+      "slug": "axis-urban-homes",
+      "title": "Axis urban homes",
+      "location": "2972 Westheimer Rd. Santa Ana",
+      "details": "Experience urban living at its finest in this stunning 3-bedroom apartment located in the heart of Downtown City. With breathtaking city views, a spacious open-concept layout, and modern finishes throughout, this property is designed for comfort and convenience. Enjoy easy access to dining, shopping, and public transportation right at your doorstep.",
+      "image": "Property Image.webp",
+      "locationImage": "Property Location Image.webp",
+      "bedrooms": {
+        "value": "3",
+        "icon": "bed-single-01.svg"
+      },
+      "bathrooms": {
+        "value": "2",
+        "icon": "bathtub-02.svg"
+      },
+      "area": {
+        "value": "1,500 sq. ft.",
+        "icon": "floor-plan.svg"
+      },
+      "propertyType": {
+        "value": "Apartment",
+        "icon": "building-06.svg"
+      },
+      "parking": {
+        "value": "1 assigned space",
+        "icon": "car-parking-02.svg"
+      },
+      "price": {
+        "value": "$80,000 USD",
+        "icon": "sale-tag-02.svg"
+      },
+      "agent": "william-henry",
+      "createdOn": "2025-03-15T08:57:27.000Z"
+    },
+    {
+      "slug": "serenity-grove",
+      "title": "Serenity grove",
+      "location": "2972 Westheimer Rd. Santa Ana",
+      "details": "Experience urban living at its finest in this stunning 3-bedroom apartment located in the heart of Downtown City. With breathtaking city views, a spacious open-concept layout, and modern finishes throughout, this property is designed for comfort and convenience. Enjoy easy access to dining, shopping, and public transportation right at your doorstep.",
+      "image": "Properties Images.webp",
+      "locationImage": "Property Location Image.webp",
+      "bedrooms": {
+        "value": "3",
+        "icon": "bed-single-01.svg"
+      },
+      "bathrooms": {
+        "value": "2",
+        "icon": "bathtub-02.svg"
+      },
+      "area": {
+        "value": "1,500 sq. ft.",
+        "icon": "floor-plan.svg"
+      },
+      "propertyType": {
+        "value": "Apartment",
+        "icon": "building-06.svg"
+      },
+      "parking": {
+        "value": "1 assigned space",
+        "icon": "car-parking-02.svg"
+      },
+      "price": {
+        "value": "$80,000 USD",
+        "icon": "sale-tag-02.svg"
+      },
+      "agent": "robert-lee",
+      "createdOn": "2025-03-15T09:02:53.000Z"
+    },
+    {
+      "slug": "pinewood-estate",
+      "title": "Pinewood estate",
+      "location": "2972 Westheimer Rd. Santa Ana",
+      "details": "Experience urban living at its finest in this stunning 3-bedroom apartment located in the heart of Downtown City. With breathtaking city views, a spacious open-concept layout, and modern finishes throughout, this property is designed for comfort and convenience. Enjoy easy access to dining, shopping, and public transportation right at your doorstep.",
+      "image": "Property Image 3.webp",
+      "locationImage": "Property Location Image.webp",
+      "bedrooms": {
+        "value": "3",
+        "icon": "bed-single-01.svg"
+      },
+      "bathrooms": {
+        "value": "2",
+        "icon": "bathtub-02.svg"
+      },
+      "area": {
+        "value": "1,500 sq. ft.",
+        "icon": "floor-plan.svg"
+      },
+      "propertyType": {
+        "value": "Apartment",
+        "icon": "building-06.svg"
+      },
+      "parking": {
+        "value": "1 assigned space",
+        "icon": "car-parking-02.svg"
+      },
+      "price": {
+        "value": "$80,000 USD",
+        "icon": "sale-tag-02.svg"
+      },
+      "agent": "richard-wayne",
+      "createdOn": "2025-03-15T09:04:38.000Z"
+    },
+    {
+      "slug": "urban-oasis",
+      "title": "Urban oasis",
+      "location": "2972 Westheimer Rd. Santa Ana",
+      "details": "Experience urban living at its finest in this stunning 3-bedroom apartment located in the heart of Downtown City. With breathtaking city views, a spacious open-concept layout, and modern finishes throughout, this property is designed for comfort and convenience. Enjoy easy access to dining, shopping, and public transportation right at your doorstep.",
+      "image": "Property Image 2.webp",
+      "locationImage": "Property Location Image.webp",
+      "bedrooms": {
+        "value": "3",
+        "icon": "bed-single-01.svg"
+      },
+      "bathrooms": {
+        "value": "2",
+        "icon": "bathtub-02.svg"
+      },
+      "area": {
+        "value": "1,500 sq. ft.",
+        "icon": "floor-plan.svg"
+      },
+      "propertyType": {
+        "value": "Apartment",
+        "icon": "building-06.svg"
+      },
+      "parking": {
+        "value": "1 assigned space",
+        "icon": "car-parking-02.svg"
+      },
+      "price": {
+        "value": "$80,000 USD",
+        "icon": "sale-tag-02.svg"
+      },
+      "agent": "peter-anthony",
+      "createdOn": "2025-03-15T09:21:54.000Z"
+    },
+    {
+      "slug": "grand-terrace",
+      "title": "Grand terrace",
+      "location": "2972 Westheimer Rd. Santa Ana",
+      "details": "Experience urban living at its finest in this stunning 3-bedroom apartment located in the heart of Downtown City. With breathtaking city views, a spacious open-concept layout, and modern finishes throughout, this property is designed for comfort and convenience. Enjoy easy access to dining, shopping, and public transportation right at your doorstep.",
+      "image": "Property Image 5.webp",
+      "locationImage": "Property Location Image.webp",
+      "bedrooms": {
+        "value": "3",
+        "icon": "bed-single-01.svg"
+      },
+      "bathrooms": {
+        "value": "2",
+        "icon": "bathtub-02.svg"
+      },
+      "area": {
+        "value": "1,500 sq. ft.",
+        "icon": "floor-plan.svg"
+      },
+      "propertyType": {
+        "value": "Apartment",
+        "icon": "building-06.svg"
+      },
+      "parking": {
+        "value": "1 assigned space",
+        "icon": "car-parking-02.svg"
+      },
+      "price": {
+        "value": "$80,000 USD",
+        "icon": "sale-tag-02.svg"
+      },
+      "agent": "paul-michael",
+      "createdOn": "2025-03-15T09:22:08.000Z"
+    },
+    {
+      "slug": "quartz-residences",
+      "title": "Quartz residences",
+      "location": "2972 Westheimer Rd. Santa Ana",
+      "details": "Experience urban living at its finest in this stunning 3-bedroom apartment located in the heart of Downtown City. With breathtaking city views, a spacious open-concept layout, and modern finishes throughout, this property is designed for comfort and convenience. Enjoy easy access to dining, shopping, and public transportation right at your doorstep.",
+      "image": "Property Image 6.webp",
+      "locationImage": "Property Location Image.webp",
+      "bedrooms": {
+        "value": "3",
+        "icon": "bed-single-01.svg"
+      },
+      "bathrooms": {
+        "value": "2",
+        "icon": "bathtub-02.svg"
+      },
+      "area": {
+        "value": "1,500 sq. ft.",
+        "icon": "floor-plan.svg"
+      },
+      "propertyType": {
+        "value": "Apartment",
+        "icon": "building-06.svg"
+      },
+      "parking": {
+        "value": "1 assigned space",
+        "icon": "car-parking-02.svg"
+      },
+      "price": {
+        "value": "$80,000 USD",
+        "icon": "sale-tag-02.svg"
+      },
+      "agent": "john-paul",
+      "createdOn": "2025-03-15T09:22:29.000Z"
+    },
+    {
+      "slug": "zenith-residences",
+      "title": "Zenith residences",
+      "location": "2972 Westheimer Rd. Santa Ana",
+      "details": "Experience urban living at its finest in this stunning 3-bedroom apartment located in the heart of Downtown City. With breathtaking city views, a spacious open-concept layout, and modern finishes throughout, this property is designed for comfort and convenience. Enjoy easy access to dining, shopping, and public transportation right at your doorstep.",
+      "image": "Property Image 7.webp",
+      "locationImage": "Property Location Image.webp",
+      "bedrooms": {
+        "value": "3",
+        "icon": "bed-single-01.svg"
+      },
+      "bathrooms": {
+        "value": "2",
+        "icon": "bathtub-02.svg"
+      },
+      "area": {
+        "value": "1,500 sq. ft.",
+        "icon": "floor-plan.svg"
+      },
+      "propertyType": {
+        "value": "Apartment",
+        "icon": "building-06.svg"
+      },
+      "parking": {
+        "value": "1 assigned space",
+        "icon": "car-parking-02.svg"
+      },
+      "price": {
+        "value": "$80,000 USD",
+        "icon": "sale-tag-02.svg"
+      },
+      "agent": "george-allen",
+      "createdOn": "2025-03-15T09:23:00.000Z"
+    },
+    {
+      "slug": "livanta-villa",
+      "title": "Livanta villa",
+      "location": "2972 Westheimer Rd. Santa Ana",
+      "details": "Experience urban living at its finest in this stunning 3-bedroom apartment located in the heart of Downtown City. With breathtaking city views, a spacious open-concept layout, and modern finishes throughout, this property is designed for comfort and convenience. Enjoy easy access to dining, shopping, and public transportation right at your doorstep.",
+      "image": "Property Image 8.webp",
+      "locationImage": "Property Location Image.webp",
+      "bedrooms": {
+        "value": "3",
+        "icon": "bed-single-01.svg"
+      },
+      "bathrooms": {
+        "value": "2",
+        "icon": "bathtub-02.svg"
+      },
+      "area": {
+        "value": "1,500 sq. ft.",
+        "icon": "floor-plan.svg"
+      },
+      "propertyType": {
+        "value": "Apartment",
+        "icon": "building-06.svg"
+      },
+      "parking": {
+        "value": "1 assigned space",
+        "icon": "car-parking-02.svg"
+      },
+      "price": {
+        "value": "$80,000 USD",
+        "icon": "sale-tag-02.svg"
+      },
+      "agent": "david-backham",
+      "createdOn": "2025-03-15T09:23:19.000Z"
+    },
+    {
+      "slug": "habiq-residences",
+      "title": "Habiq residences",
+      "location": "2972 Westheimer Rd. Santa Ana",
+      "details": "Experience urban living at its finest in this stunning 3-bedroom apartment located in the heart of Downtown City. With breathtaking city views, a spacious open-concept layout, and modern finishes throughout, this property is designed for comfort and convenience. Enjoy easy access to dining, shopping, and public transportation right at your doorstep.",
+      "image": "Properties Image.webp",
+      "locationImage": "Property Location Image.webp",
+      "bedrooms": {
+        "value": "3",
+        "icon": "bed-single-01.svg"
+      },
+      "bathrooms": {
+        "value": "2",
+        "icon": "bathtub-02.svg"
+      },
+      "area": {
+        "value": "1,500 sq. ft.",
+        "icon": "floor-plan.svg"
+      },
+      "propertyType": {
+        "value": "Apartment",
+        "icon": "building-06.svg"
+      },
+      "parking": {
+        "value": "1 assigned space",
+        "icon": "car-parking-02.svg"
+      },
+      "price": {
+        "value": "$80,000 USD",
+        "icon": "sale-tag-02.svg"
+      },
+      "agent": "charles-joseph",
+      "createdOn": "2025-03-15T09:23:40.000Z"
+    }
+  ],
+  "blogs": [
+    {
+      "slug": "first-time-home-buyer-guide-everything-you-need-to-know",
+      "title": "First-Time home buyer guide: everything you need to know",
+      "date": "2025-03-16T10:18:10.000Z",
+      "category": "Buying tips",
+      "readTime": "4 min read",
+      "featured": false,
+      "image": "Blog Image 1.png",
+      "author": {
+        "name": "David backham",
+        "designation": "Agents",
+        "avatar": "Client Pic 3.svg"
+      },
+      "content": "<h2>Understand your budget</h2><p>Before you even start browsing listings, it’s essential to know what you can afford. Typically, first-time buyers need 10–20% of the home's price as a down payment. Some programs allow lower down payments. Secure a pre-approval letter from a lender to know exactly how much you can borrow and to show sellers you’re serious.</p><h2>Research the market</h2><p>A little research goes a long way when buying a home. Prices, interest rates, and market activity can vary depending on where you're looking to buy. Research neighborhoods for safety, proximity to schools, parks, shopping, and your commute to work.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:1136px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"1136px\"><div><img alt=\"__wf_reserved_inherit\" src=\"{{media:Blog Details Wide Image.webp}}\" width=\"auto\" height=\"auto\" loading=\"lazy\"></div></figure><h2>Finding the right home</h2><p>Now comes the fun part: searching for your new home. What do you need in a home (number of bedrooms, bathrooms, etc.) vs. what would be nice to have (a swimming pool, large backyard)? They can help you find homes, negotiate offers, and guide you through paperwork.</p><h2>Conclusion:</h2><p>Buying your first home is an emotional and rewarding experience. With a little research, the right tools, and a good team of professionals, you can navigate the process smoothly. Take your time, and remember—it’s all about finding the right fit for you.</p>"
+    },
+    {
+      "slug": "how-to-sell-your-home-faster-get-the-best-price",
+      "title": "How to sell your home faster & get the best price",
+      "date": "2025-03-16T10:19:36.000Z",
+      "category": "Buying tips",
+      "readTime": "4 min read",
+      "featured": false,
+      "image": "Blog Image 2.webp",
+      "author": {
+        "name": "David backham",
+        "designation": "Agents",
+        "avatar": "Client Pic 3.svg"
+      },
+      "content": "<h2>Understand your budget</h2><p>Before you even start browsing listings, it’s essential to know what you can afford. Typically, first-time buyers need 10–20% of the home's price as a down payment. Some programs allow lower down payments. Secure a pre-approval letter from a lender to know exactly how much you can borrow and to show sellers you’re serious.</p><h2>Research the market</h2><p>A little research goes a long way when buying a home. Prices, interest rates, and market activity can vary depending on where you're looking to buy. Research neighborhoods for safety, proximity to schools, parks, shopping, and your commute to work.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:1136px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"1136px\"><div><img alt=\"__wf_reserved_inherit\" src=\"{{media:Blog Details Wide Image.webp}}\" width=\"auto\" height=\"auto\" loading=\"lazy\"></div></figure><h2>Finding the right home</h2><p>Now comes the fun part: searching for your new home. What do you need in a home (number of bedrooms, bathrooms, etc.) vs. what would be nice to have (a swimming pool, large backyard)? They can help you find homes, negotiate offers, and guide you through paperwork.</p><h2>Conclusion:</h2><p>Buying your first home is an emotional and rewarding experience. With a little research, the right tools, and a good team of professionals, you can navigate the process smoothly. Take your time, and remember—it’s all about finding the right fit for you.</p>"
+    },
+    {
+      "slug": "renting-vs-buying-which-one-is-right-for-you",
+      "title": "Renting vs. Buying: Which one is right for you?",
+      "date": "2025-03-16T10:20:00.000Z",
+      "category": "Buying tips",
+      "readTime": "4 min read",
+      "featured": false,
+      "image": "Blog Image 3.webp",
+      "author": {
+        "name": "David backham",
+        "designation": "Agents",
+        "avatar": "Client Pic 3.svg"
+      },
+      "content": "<h2>Understand your budget</h2><p>Before you even start browsing listings, it’s essential to know what you can afford. Typically, first-time buyers need 10–20% of the home's price as a down payment. Some programs allow lower down payments. Secure a pre-approval letter from a lender to know exactly how much you can borrow and to show sellers you’re serious.</p><h2>Research the market</h2><p>A little research goes a long way when buying a home. Prices, interest rates, and market activity can vary depending on where you're looking to buy. Research neighborhoods for safety, proximity to schools, parks, shopping, and your commute to work.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:1136px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"1136px\"><div><img alt=\"__wf_reserved_inherit\" src=\"{{media:Blog Details Wide Image.webp}}\" width=\"auto\" height=\"auto\" loading=\"lazy\"></div></figure><h2>Finding the right home</h2><p>Now comes the fun part: searching for your new home. What do you need in a home (number of bedrooms, bathrooms, etc.) vs. what would be nice to have (a swimming pool, large backyard)? They can help you find homes, negotiate offers, and guide you through paperwork.</p><h2>Conclusion:</h2><p>Buying your first home is an emotional and rewarding experience. With a little research, the right tools, and a good team of professionals, you can navigate the process smoothly. Take your time, and remember—it’s all about finding the right fit for you.</p>"
+    },
+    {
+      "slug": "the-top-5-mistakes-home-buyers-should-avoid",
+      "title": "The top 5 mistakes home buyers should avoid",
+      "date": "2025-03-16T10:20:34.000Z",
+      "category": "Buying tips",
+      "readTime": "4 min read",
+      "featured": false,
+      "image": "Blog Image 4.webp",
+      "author": {
+        "name": "David backham",
+        "designation": "Agents",
+        "avatar": "Client Pic 3.svg"
+      },
+      "content": "<h2>Understand your budget</h2><p>Before you even start browsing listings, it’s essential to know what you can afford. Typically, first-time buyers need 10–20% of the home's price as a down payment. Some programs allow lower down payments. Secure a pre-approval letter from a lender to know exactly how much you can borrow and to show sellers you’re serious.</p><h2>Research the market</h2><p>A little research goes a long way when buying a home. Prices, interest rates, and market activity can vary depending on where you're looking to buy. Research neighborhoods for safety, proximity to schools, parks, shopping, and your commute to work.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:1136px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"1136px\"><div><img alt=\"__wf_reserved_inherit\" src=\"{{media:Blog Details Wide Image.webp}}\" width=\"auto\" height=\"auto\" loading=\"lazy\"></div></figure><h2>Finding the right home</h2><p>Now comes the fun part: searching for your new home. What do you need in a home (number of bedrooms, bathrooms, etc.) vs. what would be nice to have (a swimming pool, large backyard)? They can help you find homes, negotiate offers, and guide you through paperwork.</p><h2>Conclusion:</h2><p>Buying your first home is an emotional and rewarding experience. With a little research, the right tools, and a good team of professionals, you can navigate the process smoothly. Take your time, and remember—it’s all about finding the right fit for you.</p>"
+    },
+    {
+      "slug": "best-real-estate-markets-to-invest-in-this-year",
+      "title": "Best real estate markets to invest in this year",
+      "date": "2025-03-16T10:20:56.000Z",
+      "category": "Buying tips",
+      "readTime": "4 min read",
+      "featured": false,
+      "image": "Blog Image.webp",
+      "author": {
+        "name": "David backham",
+        "designation": "Agents",
+        "avatar": "Client Pic 3.svg"
+      },
+      "content": "<h2>Understand your budget</h2><p>Before you even start browsing listings, it’s essential to know what you can afford. Typically, first-time buyers need 10–20% of the home's price as a down payment. Some programs allow lower down payments. Secure a pre-approval letter from a lender to know exactly how much you can borrow and to show sellers you’re serious.</p><h2>Research the market</h2><p>A little research goes a long way when buying a home. Prices, interest rates, and market activity can vary depending on where you're looking to buy. Research neighborhoods for safety, proximity to schools, parks, shopping, and your commute to work.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:1136px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"1136px\"><div><img alt=\"__wf_reserved_inherit\" src=\"{{media:Blog Details Wide Image.webp}}\" width=\"auto\" height=\"auto\" loading=\"lazy\"></div></figure><h2>Finding the right home</h2><p>Now comes the fun part: searching for your new home. What do you need in a home (number of bedrooms, bathrooms, etc.) vs. what would be nice to have (a swimming pool, large backyard)? They can help you find homes, negotiate offers, and guide you through paperwork.</p><h2>Conclusion:</h2><p>Buying your first home is an emotional and rewarding experience. With a little research, the right tools, and a good team of professionals, you can navigate the process smoothly. Take your time, and remember—it’s all about finding the right fit for you.</p>"
+    },
+    {
+      "slug": "profitable-investment-property",
+      "title": "How to spot a profitable investment property",
+      "date": "2025-03-16T10:21:33.000Z",
+      "category": "Buying tips",
+      "readTime": "4 min read",
+      "featured": false,
+      "image": "Blog Image .webp",
+      "author": {
+        "name": "David backham",
+        "designation": "Agents",
+        "avatar": "Client Pic 3.svg"
+      },
+      "content": "<h2>Understand your budget</h2><p>Before you even start browsing listings, it’s essential to know what you can afford. Typically, first-time buyers need 10–20% of the home's price as a down payment. Some programs allow lower down payments. Secure a pre-approval letter from a lender to know exactly how much you can borrow and to show sellers you’re serious.</p><h2>Research the market</h2><p>A little research goes a long way when buying a home. Prices, interest rates, and market activity can vary depending on where you're looking to buy. Research neighborhoods for safety, proximity to schools, parks, shopping, and your commute to work.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:1136px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"1136px\"><div><img alt=\"__wf_reserved_inherit\" src=\"{{media:Blog Details Wide Image.webp}}\" width=\"auto\" height=\"auto\" loading=\"lazy\"></div></figure><h2>Finding the right home</h2><p>Now comes the fun part: searching for your new home. What do you need in a home (number of bedrooms, bathrooms, etc.) vs. what would be nice to have (a swimming pool, large backyard)? They can help you find homes, negotiate offers, and guide you through paperwork.</p><h2>Conclusion:</h2><p>Buying your first home is an emotional and rewarding experience. With a little research, the right tools, and a good team of professionals, you can navigate the process smoothly. Take your time, and remember—it’s all about finding the right fit for you.</p>"
+    },
+    {
+      "slug": "smart-home-invest",
+      "title": "The future of smart homes: Should you invest?",
+      "date": "2025-03-16T10:22:00.000Z",
+      "category": "Buying tips",
+      "readTime": "4 min read",
+      "featured": false,
+      "image": "Blog Image 7.webp",
+      "author": {
+        "name": "David backham",
+        "designation": "Agents",
+        "avatar": "Client Pic 3.svg"
+      },
+      "content": "<h2>Understand your budget</h2><p>Before you even start browsing listings, it’s essential to know what you can afford. Typically, first-time buyers need 10–20% of the home's price as a down payment. Some programs allow lower down payments. Secure a pre-approval letter from a lender to know exactly how much you can borrow and to show sellers you’re serious.</p><h2>Research the market</h2><p>A little research goes a long way when buying a home. Prices, interest rates, and market activity can vary depending on where you're looking to buy. Research neighborhoods for safety, proximity to schools, parks, shopping, and your commute to work.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:1136px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"1136px\"><div><img alt=\"__wf_reserved_inherit\" src=\"{{media:Blog Details Wide Image.webp}}\" width=\"auto\" height=\"auto\" loading=\"lazy\"></div></figure><h2>Finding the right home</h2><p>Now comes the fun part: searching for your new home. What do you need in a home (number of bedrooms, bathrooms, etc.) vs. what would be nice to have (a swimming pool, large backyard)? They can help you find homes, negotiate offers, and guide you through paperwork.</p><h2>Conclusion:</h2><p>Buying your first home is an emotional and rewarding experience. With a little research, the right tools, and a good team of professionals, you can navigate the process smoothly. Take your time, and remember—it’s all about finding the right fit for you.</p>"
+    },
+    {
+      "slug": "budget-reno-sellers",
+      "title": "Budget-friendly home renovation ideas for sellers",
+      "date": "2025-03-16T10:22:19.000Z",
+      "category": "Buying tips",
+      "readTime": "4 min read",
+      "featured": false,
+      "image": "Blog Image 8.webp",
+      "author": {
+        "name": "David backham",
+        "designation": "Agents",
+        "avatar": "Client Pic 3.svg"
+      },
+      "content": "<h2>Understand your budget</h2><p>Before you even start browsing listings, it’s essential to know what you can afford. Typically, first-time buyers need 10–20% of the home's price as a down payment. Some programs allow lower down payments. Secure a pre-approval letter from a lender to know exactly how much you can borrow and to show sellers you’re serious.</p><h2>Research the market</h2><p>A little research goes a long way when buying a home. Prices, interest rates, and market activity can vary depending on where you're looking to buy. Research neighborhoods for safety, proximity to schools, parks, shopping, and your commute to work.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:1136px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"1136px\"><div><img alt=\"__wf_reserved_inherit\" src=\"{{media:Blog Details Wide Image.webp}}\" width=\"auto\" height=\"auto\" loading=\"lazy\"></div></figure><h2>Finding the right home</h2><p>Now comes the fun part: searching for your new home. What do you need in a home (number of bedrooms, bathrooms, etc.) vs. what would be nice to have (a swimming pool, large backyard)? They can help you find homes, negotiate offers, and guide you through paperwork.</p><h2>Conclusion:</h2><p>Buying your first home is an emotional and rewarding experience. With a little research, the right tools, and a good team of professionals, you can navigate the process smoothly. Take your time, and remember—it’s all about finding the right fit for you.</p>"
+    },
+    {
+      "slug": "green-property",
+      "title": "Home staging tips to sell faster & for more money",
+      "date": "2025-03-16T10:24:00.000Z",
+      "category": "Buying tips",
+      "readTime": "4 min read",
+      "featured": true,
+      "image": "Blog Image-2.webp",
+      "author": {
+        "name": "David backham",
+        "designation": "Agents",
+        "avatar": "Client Pic 3.svg"
+      },
+      "content": "<h2>Understand your budget</h2><p>Before you even start browsing listings, it’s essential to know what you can afford. Typically, first-time buyers need 10–20% of the home's price as a down payment. Some programs allow lower down payments. Secure a pre-approval letter from a lender to know exactly how much you can borrow and to show sellers you’re serious.</p><h2>Research the market</h2><p>A little research goes a long way when buying a home. Prices, interest rates, and market activity can vary depending on where you're looking to buy. Research neighborhoods for safety, proximity to schools, parks, shopping, and your commute to work.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:1136px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"1136px\"><div><img alt=\"__wf_reserved_inherit\" src=\"{{media:Blog Details Wide Image.webp}}\" width=\"auto\" height=\"auto\" loading=\"lazy\"></div></figure><h2>Finding the right home</h2><p>Now comes the fun part: searching for your new home. What do you need in a home (number of bedrooms, bathrooms, etc.) vs. what would be nice to have (a swimming pool, large backyard)? They can help you find homes, negotiate offers, and guide you through paperwork.</p><h2>Conclusion:</h2><p>Buying your first home is an emotional and rewarding experience. With a little research, the right tools, and a good team of professionals, you can navigate the process smoothly. Take your time, and remember—it’s all about finding the right fit for you.</p>"
+    },
+    {
+      "slug": "how-to-negotiate-like-a-pro-when-buying-a-home",
+      "title": "How to negotiate like a pro when buying a home",
+      "date": "2025-03-21T09:55:44.000Z",
+      "category": "Buying tips",
+      "readTime": "4 min read",
+      "featured": false,
+      "image": "Frame 1430104738 (1).jpg",
+      "author": {
+        "name": "David backham",
+        "designation": "Agents",
+        "avatar": "Client Pic 3.svg"
+      },
+      "content": "<h2>Understand your budget</h2><p>Before you even start browsing listings, it’s essential to know what you can afford. Typically, first-time buyers need 10–20% of the home's price as a down payment. Some programs allow lower down payments. Secure a pre-approval letter from a lender to know exactly how much you can borrow and to show sellers you’re serious.</p><h2>Research the market</h2><p>A little research goes a long way when buying a home. Prices, interest rates, and market activity can vary depending on where you're looking to buy. Research neighborhoods for safety, proximity to schools, parks, shopping, and your commute to work.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:1136px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"1136px\"><div><img alt=\"__wf_reserved_inherit\" src=\"{{media:Blog Details Wide Image.webp}}\" width=\"auto\" height=\"auto\" loading=\"lazy\"></div></figure><h2>Finding the right home</h2><p>Now comes the fun part: searching for your new home. What do you need in a home (number of bedrooms, bathrooms, etc.) vs. what would be nice to have (a swimming pool, large backyard)? They can help you find homes, negotiate offers, and guide you through paperwork.</p><h2>Conclusion:</h2><p>Buying your first home is an emotional and rewarding experience. With a little research, the right tools, and a good team of professionals, you can navigate the process smoothly. Take your time, and remember—it’s all about finding the right fit for you.</p>"
+    }
+  ]
+}

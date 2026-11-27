@@ -1,0 +1,129 @@
+---
+import { isCurrentPath } from '@/lib/utils';
+
+const isCurrent = (href: string) => isCurrentPath(Astro.url.pathname, href);
+---
+
+<div class="hero-v2-sticky-block">
+  <div data-animation="default" class="navbar w-nav" data-wf--navbar--variant="base" data-easing2="ease" data-easing="ease" data-collapse="medium" data-w-id="89992c69-3077-6bf2-02b0-91cc8acfb180" role="banner" data-duration="400">
+    <div class="main-container w-container">
+      <div class="navbar-content-wrap">
+        <div class="navbar-content-block">
+          <a href="/home/home-v1" class:list={["nav-brand-block w-nav-brand", { "w--current": isCurrent("/home/home-v1") }]} aria-current={isCurrent("/home/home-v1") ? "page" : undefined}><img src="/images/Brand-Black.svg" loading="lazy" alt="Brand Black Image" class="nav-brand-image"><img src="/images/Brand.svg" loading="lazy" alt="Brand Logo
+" class="nav-brand-image image-white"></a>
+          <nav role="navigation" class="nav-menu w-nav-menu">
+            <div class="nav-menu-content">
+              <a href="/home/home-v1" class:list={["nav-link w-inline-block", { "w--current": isCurrent("/home/home-v1") }]} aria-current={isCurrent("/home/home-v1") ? "page" : undefined}>
+                <div class="nav-link-text">Home</div>
+              </a>
+              <a href="/about" class:list={["nav-link w-inline-block", { "w--current": isCurrent("/about") }]} aria-current={isCurrent("/about") ? "page" : undefined}>
+                <div class="nav-link-text">About</div>
+              </a>
+              <a href="/service" class:list={["nav-link w-inline-block", { "w--current": isCurrent("/service") }]} aria-current={isCurrent("/service") ? "page" : undefined}>
+                <div class="nav-link-text">Services</div>
+              </a>
+              <a href="/properties" class:list={["nav-link w-inline-block", { "w--current": isCurrent("/properties") }]} aria-current={isCurrent("/properties") ? "page" : undefined}>
+                <div class="nav-link-text">Properties</div>
+              </a>
+              <a href="/blog" class:list={["nav-link w-inline-block", { "w--current": isCurrent("/blog") }]} aria-current={isCurrent("/blog") ? "page" : undefined}>
+                <div class="nav-link-text">Blog</div>
+              </a>
+              <div data-hover="false" data-delay="1500" data-w-id="04db1931-9eb1-4d95-f810-c7d627e0073d" class="navbar-dropdown w-dropdown">
+                <div class="navbar-dropdown-toggle w-dropdown-toggle">
+                  <div class="nav-link-text v2">Pages</div><img src="/images/arrow-down-01-1.svg" loading="lazy" alt="arrow-down" class="dropdown-icon"><img src="/images/arrow-down-01.svg" loading="lazy" alt="arrow-down" class="dropdown-icon-white">
+                </div>
+                <nav class="navbar-dropdown-list w-dropdown-list">
+                  <div class="navbar-dropdown-content-wrap">
+                    <div class="navbar-dropdown-content-block">
+                      <div class="navbar-dropdown-item">
+                        <div class="navbar-dropdown-header">Pages</div>
+                        <div class="navbar-dropdown-links">
+                          <a href="/home/home-v1" class:list={["nav-dropdown-link", { "w--current": isCurrent("/home/home-v1") }]} aria-current={isCurrent("/home/home-v1") ? "page" : undefined}>Home V1</a>
+                          <a href="/home/home-v2" class:list={["nav-dropdown-link", { "w--current": isCurrent("/home/home-v2") }]} aria-current={isCurrent("/home/home-v2") ? "page" : undefined}>Home V2</a>
+                          <a href="/about" class:list={["nav-dropdown-link", { "w--current": isCurrent("/about") }]} aria-current={isCurrent("/about") ? "page" : undefined}>About us</a>
+                          <a href="/service" class:list={["nav-dropdown-link", { "w--current": isCurrent("/service") }]} aria-current={isCurrent("/service") ? "page" : undefined}>Services</a>
+                          <a href="/contact" class:list={["nav-dropdown-link", { "w--current": isCurrent("/contact") }]} aria-current={isCurrent("/contact") ? "page" : undefined}>Contact us</a>
+                          <a href="/agents" class:list={["nav-dropdown-link", { "w--current": isCurrent("/agents") }]} aria-current={isCurrent("/agents") ? "page" : undefined}>Agents</a>
+                          <a href="/properties" class:list={["nav-dropdown-link", { "w--current": isCurrent("/properties") }]} aria-current={isCurrent("/properties") ? "page" : undefined}>Properties</a>
+                          <a href="/blog" class:list={["nav-dropdown-link", { "w--current": isCurrent("/blog") }]} aria-current={isCurrent("/blog") ? "page" : undefined}>Blog</a>
+                          <a href="/add-property" class:list={["nav-dropdown-link", { "w--current": isCurrent("/add-property") }]} aria-current={isCurrent("/add-property") ? "page" : undefined}>Add property</a>
+                        </div>
+                      </div>
+                      <div class="navbar-dropdown-item">
+                        <div class="navbar-dropdown-header">CMS pages</div>
+                        <div class="navbar-dropdown-links">
+                          <a href="/team/peter-anthony" class:list={["nav-dropdown-link", { "w--current": isCurrent("/team/peter-anthony") }]} aria-current={isCurrent("/team/peter-anthony") ? "page" : undefined}>Agent details</a>
+                          <a href="/properties/habiq-residences" class:list={["nav-dropdown-link", { "w--current": isCurrent("/properties/habiq-residences") }]} aria-current={isCurrent("/properties/habiq-residences") ? "page" : undefined}>Properties details</a>
+                          <a href="/blogs/green-property" class:list={["nav-dropdown-link", { "w--current": isCurrent("/blogs/green-property") }]} aria-current={isCurrent("/blogs/green-property") ? "page" : undefined}>Blog Details</a>
+                        </div>
+                      </div>
+                      <div class="navbar-dropdown-item">
+                        <div class="navbar-dropdown-header">Utility pages</div>
+                        <div class="navbar-dropdown-links">
+                          <a href="/utility/license" class:list={["nav-dropdown-link", { "w--current": isCurrent("/utility/license") }]} aria-current={isCurrent("/utility/license") ? "page" : undefined}>Licenses</a>
+                          <a href="/utility/style-guide" class:list={["nav-dropdown-link", { "w--current": isCurrent("/utility/style-guide") }]} aria-current={isCurrent("/utility/style-guide") ? "page" : undefined}>Style guide</a>
+                          <a href="/utility/changelog" class:list={["nav-dropdown-link", { "w--current": isCurrent("/utility/changelog") }]} aria-current={isCurrent("/utility/changelog") ? "page" : undefined}>Changelog</a>
+                          <a href="/401" class:list={["nav-dropdown-link", { "w--current": isCurrent("/401") }]} aria-current={isCurrent("/401") ? "page" : undefined}>401</a>
+                          <a href="/404" class:list={["nav-dropdown-link", { "w--current": isCurrent("/404") }]} aria-current={isCurrent("/404") ? "page" : undefined}>404</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </nav>
+              </div>
+              <a href="/agents" class:list={["nav-link w-inline-block", { "w--current": isCurrent("/agents") }]} aria-current={isCurrent("/agents") ? "page" : undefined}>
+                <div class="nav-link-text">Agents</div>
+              </a>
+              <div class="nav-button-desktop-mobile">
+                <a href="/contact" class:list={["secondary-button w-inline-block", { "w--current": isCurrent("/contact") }]} aria-current={isCurrent("/contact") ? "page" : undefined}>
+                  <div class="button-text">Contact us</div>
+                </a>
+              </div>
+            </div>
+          </nav>
+          <div class="nav-buttons-block">
+            <div class="menu-button w-nav-button">
+              <div class="menu-icon w-icon-nav-menu"></div>
+            </div>
+            <div class="nav-button-desktop">
+              <a href="/contact" class:list={["secondary-button nav w-inline-block", { "w--current": isCurrent("/contact") }]} aria-current={isCurrent("/contact") ? "page" : undefined}>
+                <div class="button-text">Contact us</div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div data-w-id="5a4eb60a-c399-f175-ab3c-37d8478680f5" class="default-hero-v2-image-s">
+    <div style="-webkit-transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0deg) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0deg) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0deg) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0deg) skew(0, 0)" class="default-hero-v2-image-block _1"><img src="/images/Hero-V2-Image-1.webp" loading="lazy" alt="Hero V2 Image 1" class="default-hero-v2-image"></div>
+    <div style="-webkit-transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0deg) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0deg) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0deg) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0deg) skew(0, 0)" class="default-hero-v2-image-block _2"><img src="/images/Hero-V2-Image-2.webp" loading="lazy" alt="Hero V2 Image 2" class="default-hero-v2-image"></div>
+    <div style="-webkit-transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0deg) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0deg) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0deg) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0deg) skew(0, 0)" class="default-hero-v2-image-block _3"><img src="/images/Hero-Image-3.webp" loading="lazy" alt="Hero Image 3" class="default-hero-v2-image"></div>
+  </div>
+  <section class="default-hero-v2-section">
+    <div class="hero-v2-gap">
+      <div class="w-layout-blockcontainer main-container w-container">
+        <div class="hero-v2-content-wrap">
+          <div class="hero-v2-content-block">
+            <div class="hero-v2-header-content">
+              <div data-w-id="6757ed5e-12cc-9a70-10c0-83fe86cd23e1" style="-webkit-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="section-header-block align-center">
+                <div class="title-block width-medium-hero-v2">
+                  <h1 class="display-header">Find your dream home with ease</h1>
+                </div>
+                <div class="summery-block margin-medium width-small">
+                  <p class="body-text-default">Discover the perfect property tailored to your lifestyle. Browse, compare, and connect with trusted agents effortlessly.</p>
+                </div>
+                <div class="button-block space-small">
+                  <a href="/contact" class:list={["primary-button border w-inline-block", { "w--current": isCurrent("/contact") }]} aria-current={isCurrent("/contact") ? "page" : undefined}>
+                    <div class="button-text">Get started</div>
+                    <div class="button-arrow-block"><img src="/images/Button-Arrrow.svg" loading="lazy" alt="Button Arrrow" class="button-arrow"><img src="/images/Button-Arrrow.svg" loading="lazy" alt="Button Arrrow" class="button-arrow-ab"></div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>

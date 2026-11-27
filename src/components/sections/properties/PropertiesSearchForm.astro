@@ -1,0 +1,45 @@
+---
+import { isCurrentPath } from '@/lib/utils';
+
+const isCurrent = (href: string) => isCurrentPath(Astro.url.pathname, href);
+---
+
+<div class="main-container">
+  <div data-w-id="f4ced56f-a8dc-7631-5fe3-31e827d15fec" style="-webkit-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="main-property-container">
+    <div class="main-property-container-content">
+      <div class="property-form-search">
+        <div class="property-form-serach-block w-form">
+          <form id="email-form" name="email-form" data-name="Email Form" method="get" class="property-form-search" data-wf-page-id="67d7e94bb5a54d6da4bb982f" data-wf-element-id="f4ced56f-a8dc-7631-5fe3-31e827d15ff0">
+            <div class="search-field-block"><input class="search-field-main w-input" maxlength="256" name="Search" data-name="Search" placeholder="Search property" type="text" id="Search-3" required="">
+              <a href="/properties" class:list={["search-button w-button", { "w--current": isCurrent("/properties") }]} aria-current={isCurrent("/properties") ? "page" : undefined}>Search<br></a>
+            </div><select id="Property-Type-2" name="Property-Type-2" data-name="Property Type 2" class="property-select-field w-select">
+              <option value="">Property Type</option>
+              <option value="First">Apartment</option>
+              <option value="Second">Residential</option>
+              <option value="Third">Commercial</option>
+              <option value="Four">Office space</option>
+            </select><select id="Location-2" name="Location-2" data-name="Location 2" class="property-select-field w-select">
+              <option value="">Location</option>
+              <option value="First">Miami</option>
+              <option value="Second">Los Angelas</option>
+              <option value="Third">New york</option>
+              <option value="Four">San Francisco</option>
+            </select><select id="Price-Range-2" name="Price-Range-2" data-name="Price Range 2" class="property-select-field w-select">
+              <option value="">Price Range</option>
+              <option value="First">10K - 50k</option>
+              <option value="Second">50K - 100k</option>
+              <option value="Third">100k - 500K</option>
+              <option value="Four">500K Up</option>
+            </select>
+          </form>
+          <div class="w-form-done">
+            <div>Thank you! Your submission has been received!</div>
+          </div>
+          <div class="w-form-fail">
+            <div>Oops! Something went wrong while submitting the form.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

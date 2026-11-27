@@ -1,0 +1,78 @@
+---
+/*
+ * Search results page. Markup follows the theme's search result styles
+ * (search-result-items › serach-item › search-link / search-text-block);
+ * results come from the static /search-index.json built from the CMS.
+ */
+---
+
+<div class="search-page">
+  <div class="main-container w-container">
+    <h1 class="display-header">Search results</h1>
+    <form action="/search" class="search-block w-form"><input class="search-text-field w-input" maxlength="256" name="query" placeholder="Search…" type="search" id="search" required=""><input type="submit" class="page-search-button w-button" value="Search"></form>
+    <div data-search-results hidden></div>
+  </div>
+</div>
+
+<script>
+  import type { SearchDocument } from '@/lib/search';
+
+  const SNIPPET_LENGTH = 300;
+
+  function el<K extends keyof HTMLElementTagNameMap>(tag: K, className?: string, text?: string) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function snippet(text: string) {
+    return text.length > SNIPPET_LENGTH ? `${text.slice(0, SNIPPET_LENGTH).trimEnd()}…` : text;
+  }
+
+  async function run() {
+    const container = document.querySelector<HTMLElement>('[data-search-results]');
+    const input = document.querySelector<HTMLInputElement>('#search');
+    const query = new URLSearchParams(window.location.search).get('query')?.trim() ?? '';
+    if (!container || !input || !query) return;
+    input.value = query;
+
+    const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
+    let docs: SearchDocument[] = [];
+    try {
+      const res = await fetch('/search-index.json');
+      if (res.ok) docs = await res.json();
+    } catch {
+      docs = [];
+    }
+
+    const scored = docs
+      .map((doc) => {
+        const title = doc.title.toLowerCase();
+        const text = doc.text.toLowerCase();
+        if (!terms.every((t) => title.includes(t) || text.includes(t))) return null;
+        const score = terms.reduce((s, t) => s + (title.includes(t) ? 3 : 0) + (text.includes(t) ? 1 : 0), 0);
+        return { doc, score };
+      })
+      .filter((r): r is { doc: SearchDocument; score: number } => r !== null)
+      .sort((a, b) => b.score - a.score);
+
+    const items = el('div', 'search-result-items');
+    if (scored.length === 0) {
+      items.append(el('p', 'body-text-default', 'No results found.'));
+    }
+    for (const { doc } of scored) {
+      const item = el('div', 'serach-item');
+      const link = el('a', 'search-link', doc.title);
+      link.href = doc.url;
+      const block = el('div', 'search-text-block');
+      block.append(el('div', 'body-text-default', `${window.location.host}${doc.url}`), el('p', 'body-text-default', snippet(doc.text)));
+      item.append(link, block);
+      items.append(item);
+    }
+    container.replaceChildren(items);
+    container.hidden = false;
+  }
+
+  run();
+</script>

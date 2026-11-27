@@ -1,0 +1,22 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Navbar from '@/components/global/Navbar.astro';
+import BlogHeroSection from '@/components/sections/blog/BlogHeroSection.astro';
+import FeatureBlog from '@/components/sections/blog/FeatureBlog.astro';
+import BlogSection from '@/components/sections/blog/BlogSection.astro';
+import Cta from '@/components/global/Cta.astro';
+import Footer from '@/components/global/Footer.astro';
+---
+
+<BaseLayout pageId="67d7fbea7685a0b7cc159718">
+  <div class="page-wrapper">
+    <Navbar variant="white" />
+    <div class="main-wrapper">
+      <BlogHeroSection />
+      <FeatureBlog />
+      <BlogSection />
+      <Cta />
+    </div>
+    <Footer />
+  </div>
+</BaseLayout>

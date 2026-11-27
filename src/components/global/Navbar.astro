@@ -1,0 +1,78 @@
+---
+import config from '@/config/config.json';
+import menu from '@/config/menu.json';
+import { isCurrentPath } from '@/lib/utils';
+
+interface Props {
+  /** "white" is the transparent navbar used over dark heroes (home V1, agents, blog, services). */
+  variant?: 'base' | 'white';
+}
+
+const { variant = 'base' } = Astro.props;
+// Variant class for the white navbar, applied to the same elements as in the original design.
+const v = variant === 'white' ? 'w-variant-b647a81a-27e4-dbd2-be8a-e258bd1dbbbe' : undefined;
+const isCurrent = (href: string) => isCurrentPath(Astro.url.pathname, href);
+const aria = (href: string) => (isCurrent(href) ? 'page' : undefined);
+const home = menu.main[0].url;
+---
+
+<div data-animation="default" class="navbar w-nav" data-wf--navbar--variant={variant === 'white' ? 'navbar-white' : 'base'} data-easing2="ease" data-easing="ease" data-collapse="medium" data-w-id="89992c69-3077-6bf2-02b0-91cc8acfb180" role="banner" data-duration="400">
+  <div class="main-container w-container">
+    <div class="navbar-content-wrap">
+      <div class="navbar-content-block">
+        <a href={home} aria-current={aria(home)} class:list={['nav-brand-block w-nav-brand', { 'w--current': isCurrent(home) }]}><img src={config.site.logo_dark} loading="lazy" alt="Brand Black Image" class:list={['nav-brand-image', v]}><img src={config.site.logo} loading="lazy" alt="Brand Logo
+" class:list={['nav-brand-image', v, 'image-white']}></a>
+        <nav role="navigation" class:list={['nav-menu', v, 'w-nav-menu']}>
+          <div class:list={['nav-menu-content', v]}>
+            {menu.main.map((link) => (
+              <a href={link.url} aria-current={aria(link.url)} class:list={['nav-link', v, 'w-inline-block', { 'w--current': isCurrent(link.url) }]}>
+                <div class="nav-link-text">{link.name}</div>
+              </a>
+            ))}
+            <div data-hover="false" data-delay="1500" data-w-id="04db1931-9eb1-4d95-f810-c7d627e0073d" class="navbar-dropdown w-dropdown">
+              <div class="navbar-dropdown-toggle w-dropdown-toggle">
+                <div class:list={['nav-link-text v2', v]}>{menu.dropdown.name}</div><img src="/images/arrow-down-01-1.svg" loading="lazy" alt="arrow-down" class:list={['dropdown-icon', v]}><img src="/images/arrow-down-01.svg" loading="lazy" alt="arrow-down" class:list={['dropdown-icon-white', v]}>
+              </div>
+              <nav class:list={['navbar-dropdown-list', v, 'w-dropdown-list']}>
+                <div class:list={['navbar-dropdown-content-wrap', v]}>
+                  <div class:list={['navbar-dropdown-content-block', v]}>
+                    {menu.dropdown.groups.map((group) => (
+                      <div class="navbar-dropdown-item">
+                        <div class:list={['navbar-dropdown-header', v]}>{group.title}</div>
+                        <div class="navbar-dropdown-links">
+                          {group.links.map((link) => (
+                            <a href={link.url} aria-current={aria(link.url)} class:list={['nav-dropdown-link', v, { 'w--current': isCurrent(link.url) }]}>{link.name}</a>
+                          ))}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </nav>
+            </div>
+            {menu.after_dropdown.map((link) => (
+              <a href={link.url} aria-current={aria(link.url)} class:list={['nav-link', v, 'w-inline-block', { 'w--current': isCurrent(link.url) }]}>
+                <div class="nav-link-text">{link.name}</div>
+              </a>
+            ))}
+            <div class="nav-button-desktop-mobile">
+              <a href={menu.button.url} aria-current={aria(menu.button.url)} class:list={['secondary-button w-inline-block', { 'w--current': isCurrent(menu.button.url) }]}>
+                <div class:list={['button-text', v]}>{menu.button.name}</div>
+              </a>
+            </div>
+          </div>
+        </nav>
+        <div class="nav-buttons-block">
+          <div class:list={['menu-button', v, 'w-nav-button']}>
+            <div class="menu-icon w-icon-nav-menu"></div>
+          </div>
+          <div class="nav-button-desktop">
+            <a href={menu.button.url} aria-current={aria(menu.button.url)} class:list={['secondary-button nav', v, 'w-inline-block', { 'w--current': isCurrent(menu.button.url) }]}>
+              <div class:list={['button-text', v]}>{menu.button.name}</div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

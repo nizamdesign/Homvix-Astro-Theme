@@ -1,0 +1,32 @@
+{
+  "site": {
+    "title": "Homvix - Astro Real Estate Website Template",
+    "base_url": "https://homvix-astro-theme.vercel.app",
+    "lang": "en",
+    "favicon": "/images/favicon.svg",
+    "apple_touch_icon": "/images/webclip.svg",
+    "logo": "/images/Brand.svg",
+    "logo_dark": "/images/Brand-Black.svg"
+  },
+  "metadata": {
+    "description": "Homvix is a modern, responsive, and fully customizable Astro template designed specifically for real estate agencies, property listings, brokers, and agents. With a focus on user experience and conversion, Homvix helps real estate businesses showcase properties beautifully, attract clients, and close deals faster.",
+    "og_image": "/images/Open-Graph-Image_1.webp",
+    "twitter_card": "summary_large_image"
+  },
+  "footer": {
+    "summary": "Homvix real estate provides expert property services in world wide, offering tailored investment strategies and premium residential solution.",
+    "credits": [
+      {
+        "label": "Design by",
+        "name": "Glimix Studio",
+        "url": "https://glimix.studio/"
+      },
+      {
+        "label": "- Powered by",
+        "name": "Astro",
+        "url": "https://astro.build"
+      }
+    ],
+    "copyright": "© 2025 Glimix Studio All rights reserved"
+  }
+}

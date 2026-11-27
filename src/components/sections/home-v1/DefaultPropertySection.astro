@@ -1,0 +1,251 @@
+---
+import { getProperties } from '@/lib/cms';
+
+const properties = await getProperties();
+---
+
+<section class="default-property-section overflow-none">
+  <div class="section-padding-medium">
+    <div class="w-layout-blockcontainer main-container w-container">
+      <div class="default-property-content-wrap">
+        <div class="default-property-content-block">
+          <div data-w-id="696d3fdb-f451-68d9-c03c-e6b7df8c30b1" style="-webkit-transform:translate3d(10%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(10%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(10%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(10%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="default-property-header-content">
+            <div class="section-tag-block">
+              <div class="section-tag">
+                <div class="section-tag-text">Top properties</div>
+              </div>
+            </div>
+            <div data-w-id="696d3fdb-f451-68d9-c03c-e6b7df8c30b6" style="-webkit-transform:translate3d(10%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(10%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(10%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(10%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="section-header-block">
+              <div class="title-block max-width-1047px">
+                <h2 class="header-large">Explore every detail of your dream property today</h2>
+              </div>
+            </div>
+          </div>
+          <div data-w-id="696d3fdb-f451-68d9-c03c-e6b7df8c30ba" style="-webkit-transform:translate3d(10%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(10%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(10%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(10%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="default-property-slider-block">
+            <div data-delay="4000" data-animation="slide" class="default-property-slider w-slider" data-autoplay="false" data-easing="ease" data-hide-arrows="false" data-disable-swipe="false" data-autoplay-limit="0" data-nav-spacing="3" data-duration="500" data-infinite="false">
+              <div class="default-property-mask w-slider-mask">
+                <div class="default-property-slide w-slide">
+                  <div class="default-property-card-wrap w-dyn-list">
+{properties.slice(0, 1).length > 0 ? (
+<div role="list" class="default-property-card-block w-dyn-items">
+{properties.slice(0, 1).map((item) => (
+<div role="listitem" class="default-property-individual-item w-dyn-item">
+                        <div class="property-individual-card">
+                          <div class="property-card-content">
+                            <a href={`/properties/${item.slug}`} class="property-image-block w-inline-block"><img src={item.image?.url} srcset={item.image?.srcset} sizes={item.image?.srcset ? "(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px" : undefined} loading="lazy" alt="Property Image" class="property-image"></a>
+                            <div class="property-card-header-block">
+                              <a href={`/properties/${item.slug}`} class="property-card-header-link w-inline-block">
+                                <div class="title-block">
+                                  <h3 class="header-medium">{item.title}</h3>
+                                </div>
+                              </a>
+                              <div class="property-location-block"><img src="/images/Location-Icon.svg" loading="lazy" alt="Location Icon" class="property-location-icon">
+                                <div class="body-text-default">{item.location}</div>
+                              </div>
+                            </div>
+                            <div class="property-card-features">
+                              <div class="property-features-block"><img src={item.bedrooms?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                                <div class="property-feature-value">
+                                  <div class="body-text-small opcaity-100">Beds:</div>
+                                  <div class="body-text-small opcaity-100">{item.bedrooms?.value}</div>
+                                </div>
+                              </div>
+                              <div class="property-features-block"><img src={item.bathrooms?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                                <div class="property-feature-value">
+                                  <div class="body-text-small opcaity-100">Baths:</div>
+                                  <div class="body-text-small opcaity-100">{item.bathrooms?.value}</div>
+                                </div>
+                              </div>
+                              <div class="property-features-block"><img src={item.area?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                                <div class="property-feature-value">
+                                  <div class="body-text-small opcaity-100">{item.area?.value}</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+))}
+</div>
+) : (
+<div class="w-dyn-empty">
+                      <div>No items found.</div>
+                    </div>
+)}
+</div>
+                </div>
+                <div class="default-property-slide w-slide">
+                  <div class="default-property-card-wrap w-dyn-list">
+{properties.slice(1, 2).length > 0 ? (
+<div role="list" class="default-property-card-block w-dyn-items">
+{properties.slice(1, 2).map((item) => (
+<div role="listitem" class="default-property-individual-item w-dyn-item">
+                        <div class="property-individual-card">
+                          <div class="property-card-content">
+                            <div class="property-image-block">
+                              <a href={`/properties/${item.slug}`} class="property-image-block w-inline-block"><img src={item.image?.url} srcset={item.image?.srcset} sizes={item.image?.srcset ? "(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px" : undefined} loading="lazy" alt="Property Image" class="property-image"></a>
+                            </div>
+                            <div class="property-card-header-block">
+                              <a href={`/properties/${item.slug}`} class="property-card-header-link w-inline-block">
+                                <div class="title-block">
+                                  <h3 class="header-medium">{item.title}</h3>
+                                </div>
+                              </a>
+                              <div class="property-location-block"><img src="/images/Location-Icon.svg" loading="lazy" alt="Location Icon" class="property-location-icon">
+                                <div class="body-text-default">{item.location}</div>
+                              </div>
+                            </div>
+                            <div class="property-card-features">
+                              <div class="property-features-block"><img src={item.bedrooms?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                                <div class="property-feature-value">
+                                  <div class="body-text-small opcaity-100">Beds:</div>
+                                  <div class="body-text-small opcaity-100">{item.bedrooms?.value}</div>
+                                </div>
+                              </div>
+                              <div class="property-features-block"><img src={item.bathrooms?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                                <div class="property-feature-value">
+                                  <div class="body-text-small opcaity-100">Baths:</div>
+                                  <div class="body-text-small opcaity-100">{item.bathrooms?.value}</div>
+                                </div>
+                              </div>
+                              <div class="property-features-block"><img src={item.area?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                                <div class="property-feature-value">
+                                  <div class="body-text-small opcaity-100">{item.area?.value}</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+))}
+</div>
+) : (
+<div class="w-dyn-empty">
+                      <div>No items found.</div>
+                    </div>
+)}
+</div>
+                </div>
+                <div class="default-property-slide w-slide">
+                  <div class="default-property-card-wrap w-dyn-list">
+{properties.slice(2, 3).length > 0 ? (
+<div role="list" class="default-property-card-block w-dyn-items">
+{properties.slice(2, 3).map((item) => (
+<div role="listitem" class="default-property-individual-item w-dyn-item">
+                        <div class="property-individual-card">
+                          <div class="property-card-content">
+                            <div class="property-image-block">
+                              <a href={`/properties/${item.slug}`} class="property-image-block w-inline-block"><img src={item.image?.url} srcset={item.image?.srcset} sizes={item.image?.srcset ? "(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px" : undefined} loading="lazy" alt="Property Image" class="property-image"></a>
+                            </div>
+                            <div class="property-card-header-block">
+                              <a href={`/properties/${item.slug}`} class="property-card-header-link w-inline-block">
+                                <div class="title-block">
+                                  <h3 class="header-medium">{item.title}</h3>
+                                </div>
+                              </a>
+                              <div class="property-location-block"><img src="/images/Location-Icon.svg" loading="lazy" alt="Location Icon" class="property-location-icon">
+                                <div class="body-text-default">{item.location}</div>
+                              </div>
+                            </div>
+                            <div class="property-card-features">
+                              <div class="property-features-block"><img src={item.bedrooms?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                                <div class="property-feature-value">
+                                  <div class="body-text-small opcaity-100">Beds:</div>
+                                  <div class="body-text-small opcaity-100">{item.bedrooms?.value}</div>
+                                </div>
+                              </div>
+                              <div class="property-features-block"><img src={item.bathrooms?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                                <div class="property-feature-value">
+                                  <div class="body-text-small opcaity-100">Baths:</div>
+                                  <div class="body-text-small opcaity-100">{item.bathrooms?.value}</div>
+                                </div>
+                              </div>
+                              <div class="property-features-block"><img src={item.area?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                                <div class="property-feature-value">
+                                  <div class="body-text-small opcaity-100">{item.area?.value}</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+))}
+</div>
+) : (
+<div class="w-dyn-empty">
+                      <div>No items found.</div>
+                    </div>
+)}
+</div>
+                </div>
+                <div class="default-property-slide w-slide">
+                  <div class="default-property-card-wrap w-dyn-list">
+{properties.slice(3, 4).length > 0 ? (
+<div role="list" class="default-property-card-block w-dyn-items">
+{properties.slice(3, 4).map((item) => (
+<div role="listitem" class="default-property-individual-item w-dyn-item">
+                        <div class="property-individual-card">
+                          <div class="property-card-content">
+                            <div class="property-image-block">
+                              <a href={`/properties/${item.slug}`} class="property-image-block w-inline-block"><img src={item.image?.url} srcset={item.image?.srcset} sizes={item.image?.srcset ? "(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px" : undefined} loading="lazy" alt="Property Image" class="property-image"></a>
+                            </div>
+                            <div class="property-card-header-block">
+                              <a href={`/properties/${item.slug}`} class="property-card-header-link w-inline-block">
+                                <div class="title-block">
+                                  <h3 class="header-medium">{item.title}</h3>
+                                </div>
+                              </a>
+                              <div class="property-location-block"><img src="/images/Location-Icon.svg" loading="lazy" alt="Location Icon" class="property-location-icon">
+                                <div class="body-text-default">{item.location}</div>
+                              </div>
+                            </div>
+                            <div class="property-card-features">
+                              <div class="property-features-block"><img src={item.bedrooms?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                                <div class="property-feature-value">
+                                  <div class="body-text-small opcaity-100">Beds:</div>
+                                  <div class="body-text-small opcaity-100">{item.bedrooms?.value}</div>
+                                </div>
+                              </div>
+                              <div class="property-features-block"><img src={item.bathrooms?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                                <div class="property-feature-value">
+                                  <div class="body-text-small opcaity-100">Baths:</div>
+                                  <div class="body-text-small opcaity-100">{item.bathrooms?.value}</div>
+                                </div>
+                              </div>
+                              <div class="property-features-block"><img src={item.area?.icon?.url} loading="lazy" alt="" class="property-features-icon">
+                                <div class="property-feature-value">
+                                  <div class="body-text-small opcaity-100">{item.area?.value}</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+))}
+</div>
+) : (
+<div class="w-dyn-empty">
+                      <div>No items found.</div>
+                    </div>
+)}
+</div>
+                </div>
+              </div>
+              <div class="property-left-arrow w-slider-arrow-left">
+                <div aria-label="slider-icon" class="slider-icon w-embed"><svg viewBox="0 0 36 35" width="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M18 33L2.44365 17.4437M2.44365 17.4437L18 1.8873M2.44365 17.4437L33.5563 17.4436" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path>
+                  </svg></div>
+              </div>
+              <div class="property-right-arrow w-slider-arrow-right">
+                <div aria-label="slider-icon" class="slider-icon w-embed"><svg viewBox="0 0 36 35" width="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M18 2L33.5563 17.5563M33.5563 17.5563L18 33.1127M33.5563 17.5563H2.44365" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path>
+                  </svg></div>
+              </div>
+              <div class="hide w-slider-nav w-round w-num"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

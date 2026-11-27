@@ -1,0 +1,19 @@
+---
+import type { BlogEntry } from '@/lib/cms';
+
+interface Props {
+  blog: BlogEntry;
+}
+
+const { blog } = Astro.props;
+---
+
+<section class="blog-details-section">
+  <div class="blog-details-section-gap">
+    <div class="w-layout-blockcontainer main-container small w-container">
+      <div data-w-id="4d19d030-39ce-690b-8877-43969bac1017" style="-webkit-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="blog-details-rich-text-wrap">
+        <div class="blog-details-rich-text w-richtext" set:html={blog.contentHtml}></div>
+      </div>
+    </div>
+  </div>
+</section>

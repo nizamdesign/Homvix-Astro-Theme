@@ -1,0 +1,55 @@
+---
+import config from '@/config/config.json';
+import menu from '@/config/menu.json';
+import social from '@/config/social.json';
+import SocialIcon from '@/components/global/SocialIcon.astro';
+import { isCurrentPath } from '@/lib/utils';
+
+const isCurrent = (href: string) => isCurrentPath(Astro.url.pathname, href);
+const aria = (href: string) => (isCurrent(href) ? 'page' : undefined);
+const home = menu.main[0].url;
+---
+
+<section data-w-id="c08f5a63-83a0-ae3a-8c98-17d1a5d942ec" class="footer">
+  <div class="w-layout-blockcontainer main-container w-container">
+    <div class="footer-content-wrap">
+      <div class="footer-content-block">
+        <div class="footer-top-content">
+          <div class="footer-brand-content">
+            <a href={home} aria-current={aria(home)} class:list={['footer-brand-logo-block w-inline-block', { 'w--current': isCurrent(home) }]}><img src={config.site.logo} loading="lazy" alt="Brand Logo
+" class="footer-brand-image-v2"></a>
+            <div class="footer-summery-block">
+              <p class="body-text-default white-80">{config.footer.summary}</p>
+            </div>
+            <div class="footer-community-block">
+              {social.footer.map((item) => (
+                <a href={item.url} target="_blank" class="footer-community-link w-inline-block">
+                  <div aria-label="footer-community-icon" class="footer-community-icon w-embed"><SocialIcon name={item.name} /></div>
+                </a>
+              ))}
+            </div>
+          </div>
+          <div class="footer-links-content">
+            {menu.footer.map((column) => (
+              <div class="footer-links">
+                {column.map((link) => (
+                  <a href={link.url} aria-current={aria(link.url)} class:list={['footer-link-block w-inline-block', { 'w--current': isCurrent(link.url) }]}>
+                    <div class="footer-link-text">{link.name}</div>
+                  </a>
+                ))}
+              </div>
+            ))}
+          </div>
+        </div>
+        <a href={home} aria-current={aria(home)} class:list={['footer-brand-block w-inline-block', { 'w--current': isCurrent(home) }]}><img src="/images/Homvix.svg" loading="lazy" alt="Homvix Logo" class="footer-brand-image"></a>
+        <div class="footer-bottom-content">
+          <p class="body-text-default white-80">{config.footer.credits.map((c, i) => (
+            <Fragment>{`${i > 0 ? ' ' : ''}${c.label} `}<a href={c.url} class="footer-span">{c.name}</a></Fragment>
+          ))}
+          </p>
+          <p class="body-text-default white-80">{config.footer.copyright}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,20 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Navbar from '@/components/global/Navbar.astro';
+import ContactHeroSection from '@/components/sections/contact/ContactHeroSection.astro';
+import ContactSection from '@/components/sections/contact/ContactSection.astro';
+import Cta from '@/components/global/Cta.astro';
+import Footer from '@/components/global/Footer.astro';
+---
+
+<BaseLayout pageId="67d940ecedd56c52a44cc799" bodyClass="bg-pale-blue">
+  <div class="page-wrapper">
+    <Navbar />
+    <div class="main-wrapper">
+      <ContactHeroSection />
+      <ContactSection />
+      <Cta />
+    </div>
+    <Footer />
+  </div>
+</BaseLayout>

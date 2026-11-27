@@ -1,0 +1,29 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Navbar from '@/components/global/Navbar.astro';
+import PropertiesDetailsHero from '@/components/sections/property-details/PropertiesDetailsHero.astro';
+import PropertiesDetailsSection from '@/components/sections/property-details/PropertiesDetailsSection.astro';
+import Footer from '@/components/global/Footer.astro';
+import { getProperties } from '@/lib/cms';
+
+export async function getStaticPaths() {
+  const entries = await getProperties();
+  return entries.map((property) => ({ params: { slug: property.slug }, props: { property } }));
+}
+
+const { property } = Astro.props;
+
+// Initial states for breakpoint-specific interactions, from the original export.
+const interactionStyles = "@media (min-width:992px) {html.w-mod-js:not(.w-mod-ix) [data-w-id=\"2281f438-2b74-03ae-bcc3-5d67a3f0cf7d\"] {-webkit-transform:translate3d(-100%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(-100%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(-100%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(-100%, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);}html.w-mod-js:not(.w-mod-ix) [data-w-id=\"c32ddcc0-d6aa-d7fb-7883-d3a1a7e76987\"] {-webkit-transform:translate3d(0, 200%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 200%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 200%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 200%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);}}";
+---
+
+<BaseLayout pageId="67d53dcb2485fd10feadf204" title={property.title} description={property.details ?? undefined} image={property.image?.url} interactionStyles={interactionStyles}>
+  <div class="page-wrapper">
+    <Navbar />
+    <div class="main-wrapper">
+      <PropertiesDetailsHero property={property} />
+      <PropertiesDetailsSection property={property} />
+    </div>
+    <Footer />
+  </div>
+</BaseLayout>

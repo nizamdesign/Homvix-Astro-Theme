@@ -1,0 +1,70 @@
+---
+import { isCurrentPath } from '@/lib/utils';
+
+const isCurrent = (href: string) => isCurrentPath(Astro.url.pathname, href);
+---
+
+<section class="template-hero-secion">
+  <div class="template-hero-section-gap realitive">
+    <div class="landing-page-bg"></div>
+    <div class="w-layout-blockcontainer template-page-container w-container">
+      <div class="template-hero-content-wrap">
+        <div class="template-hero-content-block">
+          <div class="template-hero-header-content">
+            <div data-w-id="5d43a094-de9e-e47d-b563-24d3d1f1ee92" style="-webkit-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 10%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="template-hero-header">
+              <div class="title-block width-medium-landing-title">
+                <h1 class="template-header-large color-white">Homvix – Modern Real Estate Website Template</h1>
+              </div>
+              <div class="template-summery-block top-margin max-width">
+                <p class="template-body-text color-white">A premium Astro template designed to elevate property listings, attract clients, and close deals faster — all with stunning, modern design.</p>
+              </div>
+              <div class="template-button-block">
+                <a href="/home/home-v1" class:list={["template-page-button w-inline-block", { "w--current": isCurrent("/home/home-v1") }]} aria-current={isCurrent("/home/home-v1") ? "page" : undefined}>
+                  <div class="button-text-small">Brows Template</div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div data-w-id="4c73d419-1fcc-1013-b1fd-fdcd5ca542ca" class="template-showcase-slider-block">
+    <div class="template-showcase-slider top">
+      <div class="template-showcase-slider-item">
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/Home-V1-2-p-500.webp 500w, /images/Home-V1-2-p-800.webp 800w, /images/Home-V1-2.webp 862w" alt="Slide Image" src="/images/Home-V1-2.webp" loading="lazy" class="template-slider-image"></div>
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/Home-V2-p-500.webp 500w, /images/Home-V2-p-800.webp 800w, /images/Home-V2.webp 862w" alt="Slider Preview" src="/images/Home-V2.webp" loading="lazy" class="template-slider-image"></div>
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/Home-V1_1-p-500.webp 500w, /images/Home-V1_1-p-800.webp 800w, /images/Home-V1_1.webp 862w" alt="Slide Image" src="/images/Home-V1_1.webp" loading="lazy" class="template-slider-image"></div>
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/Home-V1-3-p-500.webp 500w, /images/Home-V1-3-p-800.webp 800w, /images/Home-V1-3.webp 862w" alt="Slide Image" src="/images/Home-V1-3.webp" loading="lazy" class="template-slider-image"></div>
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/About-p-500.webp 500w, /images/About-p-800.webp 800w, /images/About.webp 862w" alt="Slide Image" src="/images/About.webp" loading="lazy" class="template-slider-image"></div>
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/About-1-p-500.webp 500w, /images/About-1-p-800.webp 800w, /images/About-1.webp 862w" alt="Slide Image" src="/images/About-1.webp" loading="lazy" class="template-slider-image"></div>
+      </div>
+      <div class="template-showcase-slider-item">
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/Home-V1-2-p-500.webp 500w, /images/Home-V1-2-p-800.webp 800w, /images/Home-V1-2.webp 862w" alt="Slide Image" src="/images/Home-V1-2.webp" loading="lazy" class="template-slider-image"></div>
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/Home-V2-p-500.webp 500w, /images/Home-V2-p-800.webp 800w, /images/Home-V2.webp 862w" alt="Slider Preview" src="/images/Home-V2.webp" loading="lazy" class="template-slider-image"></div>
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/Home-V1_1-p-500.webp 500w, /images/Home-V1_1-p-800.webp 800w, /images/Home-V1_1.webp 862w" alt="Slide Image" src="/images/Home-V1_1.webp" loading="lazy" class="template-slider-image"></div>
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/Home-V1-3-p-500.webp 500w, /images/Home-V1-3-p-800.webp 800w, /images/Home-V1-3.webp 862w" alt="Slide Image" src="/images/Home-V1-3.webp" loading="lazy" class="template-slider-image"></div>
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/About-p-500.webp 500w, /images/About-p-800.webp 800w, /images/About.webp 862w" alt="Slide Image" src="/images/About.webp" loading="lazy" class="template-slider-image"></div>
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/About-1-p-500.webp 500w, /images/About-1-p-800.webp 800w, /images/About-1.webp 862w" alt="Slide Image" src="/images/About-1.webp" loading="lazy" class="template-slider-image"></div>
+      </div>
+    </div>
+    <div class="template-showcase-slider bottom">
+      <div class="template-showcase-slider-item">
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/Home-V1_1-p-500.webp 500w, /images/Home-V1_1-p-800.webp 800w, /images/Home-V1_1.webp 862w" alt="Slide Image" src="/images/Home-V1_1.webp" loading="lazy" class="template-slider-image"></div>
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/Home-V1-3-p-500.webp 500w, /images/Home-V1-3-p-800.webp 800w, /images/Home-V1-3.webp 862w" alt="Slide Image" src="/images/Home-V1-3.webp" loading="lazy" class="template-slider-image"></div>
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/Home-V1-2-p-500.webp 500w, /images/Home-V1-2-p-800.webp 800w, /images/Home-V1-2.webp 862w" alt="Slide Image" src="/images/Home-V1-2.webp" loading="lazy" class="template-slider-image"></div>
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/Home-V2-p-500.webp 500w, /images/Home-V2-p-800.webp 800w, /images/Home-V2.webp 862w" alt="Slider Preview" src="/images/Home-V2.webp" loading="lazy" class="template-slider-image"></div>
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/About-p-500.webp 500w, /images/About-p-800.webp 800w, /images/About.webp 862w" alt="Slide Image" src="/images/About.webp" loading="lazy" class="template-slider-image"></div>
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/About-1-p-500.webp 500w, /images/About-1-p-800.webp 800w, /images/About-1.webp 862w" alt="Slide Image" src="/images/About-1.webp" loading="lazy" class="template-slider-image"></div>
+      </div>
+      <div class="template-showcase-slider-item">
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/Home-V1_1-p-500.webp 500w, /images/Home-V1_1-p-800.webp 800w, /images/Home-V1_1.webp 862w" alt="Slide Image" src="/images/Home-V1_1.webp" loading="lazy" class="template-slider-image"></div>
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/Home-V1-3-p-500.webp 500w, /images/Home-V1-3-p-800.webp 800w, /images/Home-V1-3.webp 862w" alt="Slide Image" src="/images/Home-V1-3.webp" loading="lazy" class="template-slider-image"></div>
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/Home-V1-2-p-500.webp 500w, /images/Home-V1-2-p-800.webp 800w, /images/Home-V1-2.webp 862w" alt="Slide Image" src="/images/Home-V1-2.webp" loading="lazy" class="template-slider-image"></div>
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/Home-V2-p-500.webp 500w, /images/Home-V2-p-800.webp 800w, /images/Home-V2.webp 862w" alt="Slider Preview" src="/images/Home-V2.webp" loading="lazy" class="template-slider-image"></div>
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/About-p-500.webp 500w, /images/About-p-800.webp 800w, /images/About.webp 862w" alt="Slide Image" src="/images/About.webp" loading="lazy" class="template-slider-image"></div>
+        <div class="template-slider-image-block"><img sizes="100vw" srcset="/images/About-1-p-500.webp 500w, /images/About-1-p-800.webp 800w, /images/About-1.webp 862w" alt="Slide Image" src="/images/About-1.webp" loading="lazy" class="template-slider-image"></div>
+      </div>
+    </div>
+  </div>
+</section>

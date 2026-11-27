@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_property_features",
+  "info": {
+    "displayName": "Feature",
+    "icon": "bulletList",
+    "description": "One property feature: the value shown on cards and detail pages, and its icon."
+  },
+  "options": {},
+  "attributes": {
+    "value": { "type": "string" },
+    "icon": { "type": "media", "multiple": false, "allowedTypes": ["images"] }
+  }
+}
